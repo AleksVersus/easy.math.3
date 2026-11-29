@@ -79,6 +79,7 @@ elseif instr($lcase($cmdline_),'autotest') = 1 and loc('em.autotest.self'):
 		local try_, fail_ = 0, 0
 		local $format_ = {
 			local func_name_, o_, e_ = %args[1]
+			alias try_, fail_ = 'try_', 'fail_'
 			if 0:
 				elseif $args[0] = 'end': *pl "Autotests completed! Try: <<try_>>, fail: <<fail_>>, successful: <<try_-fail_>>."
 				elseif $args[0] = 'start-iteration': try_ += 1

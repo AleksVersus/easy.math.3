@@ -3,24 +3,17 @@ QSP-Game Функция, обратная функции RGB. На основе 
 !@ #0 - числовой код цвета
 !@pp:if(em_dergb):include
 # em.deRGB
-local red, green, blue, alpha
-local zero = rgb(0,0,0,128)	& !@ данная переменная помогает нам убрать знак из числа в случае с отрицательными значениями
-local r, g, b, a = 1, 256, 256*256, 256*256*256
-if args[0]>0:
-	!@ если числовой код цвета больше нуля, вычисляем так
-	alpha=args[0]/a
-	blue=(args[0] mod a)/b
-	green=(args[0] mod a mod b)/g
-	red=(args[0] mod a mod b mod g)/r
-else
-	!@ в противном случае вычисляем так
-	args[0]-=zero
-	alpha=args[0]/a+128
-	blue=(args[0] mod a)/b
-	green=(args[0] mod a mod b)/g
-	red=(args[0] mod a mod b mod g)/r
+local n = #args[0]
+local alpha_, b
+if n <= 0:
+	n -= rgb(0,0,0,128)	& !@ убираем знак у отрицательного числового кода
+	alpha_ = n/16777216+128
+else:
+	alpha_ = n/16777216
 end
-%result = [red, green, blue, alpha]
+n = n mod 16777216
+b = n mod 65536
+%result = [b mod 256, b/256, n/65536, alpha_]
 --- em.deRGB ---------------------------------
 !@pp:endif
 
