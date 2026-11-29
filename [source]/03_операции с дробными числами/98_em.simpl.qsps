@@ -1,0 +1,44 @@
+QSP-Game функция simplificate сравнивает два числа и выдаёт в результат большее.
+
+!@ $0 - первое число, только текстовое значение
+!@ $1 - второе число, только текстовое значение
+!@ $r - результат, текстовое значение
+!@pp:if(em_simpl):include
+# em.simpl
+local $values_, $abs_, $int_, $fract_, negative_, first_larger_
+$values_[0]=@em.dz($args[0])
+$values_[1]=@em.dz($args[1])
+if $values_[0]=$values_[1]: $result=$values_[0] & exit
+negative_[0]=instr($values_[0],'-')=1
+negative_[1]=instr($values_[1],'-')=1
+!@ при разных знаках больше положительное число
+if negative_[0]<>negative_[1]:
+	$result=iif(negative_[0],$values_[1],$values_[0])
+	exit
+end
+!@ сравниваем модули чисел
+$abs_[0]=iif(negative_[0],$mid($values_[0],2),$values_[0])
+$abs_[1]=iif(negative_[1],$mid($values_[1],2),$values_[1])
+if instr($abs_[0],'.')=0: $abs_[0]+='.0'
+if instr($abs_[1],'.')=0: $abs_[1]+='.0'
+$int_[0]=$mid($abs_[0],1,instr($abs_[0],'.')-1)
+$int_[1]=$mid($abs_[1],1,instr($abs_[1],'.')-1)
+$fract_[0]=$mid($abs_[0],instr($abs_[0],'.')+1)
+$fract_[1]=$mid($abs_[1],instr($abs_[1],'.')+1)
+if len($int_[0])<>len($int_[1]):
+	first_larger_=len($int_[0])>len($int_[1])
+elseif $int_[0]<>$int_[1]:
+	first_larger_=$int_[0]>$int_[1]
+else:
+	first_larger_=$fract_[0]>$fract_[1]
+end
+!@ для отрицательных чисел больше меньший по модулю
+if negative_[0]: first_larger_=1-first_larger_
+$result=iif(first_larger_,$values_[0],$values_[1])
+--- em.simpl ---------------------------------
+!@pp:endif
+
+Функция использует функцию em.dz.
+!@pp:if(em_simpl!=True):off
+!@pp:var(em_dz)
+!@pp:endif
