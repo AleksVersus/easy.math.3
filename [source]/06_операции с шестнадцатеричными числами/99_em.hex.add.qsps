@@ -5,36 +5,26 @@ QSP-Game Функция складывает два шестнадцатерич
 !@ $r - сумма двух чисел
 !@pp:if(em_hex_add):include
 # em.hex.add
-!@ инициализация локальных переменных и приведение слагаемых к единой длине
-local $first_add_, $second_add_ = $lcase($args[0]), $lcase($args[1])	& !@ инициализируем слагаемые
+!@ инициализация локальных переменных
+local $first_add_, $second_add_ = $lcase($args[0]), $lcase($args[1])
 local $hex_ = '0123456789abcdef'
-local max_len_, d
-max_len_ = iif(len($first_add_)>len($second_add_), len($first_add_), len($second_add_))
-local $em_zero_ = {	loop while args[0]>0 step args[0]-=1: $result+='0' } & !@ callback instead of using a function
-$first_add_ = $dyneval($em_zero_, max_len_-len($first_add_)) + $first_add_
-$second_add_ = $dyneval($em_zero_ ,max_len_-len($second_add_)) + $second_add_
-loop local last_byte_, run_ = 0, 1 while run_:
-	$result=''
-	last_byte_=0
-	loop local i,res_byte_=max_len_,0 while i>0 step i-=1:
-		!@ цикл выполняем, пока счётчик не достигнет нуля
-		!@ складываем две цифры на разряде
-        d[0] = instr($hex_, $mid($first_add_,i,1))-1
-        d[1] = instr($hex_, $mid($second_add_,i,1))-1
-		res_byte_=d[0]+d[1]+last_byte_
-		!@ вычисляем переполнение
-		last_byte_=res_byte_/16
-		!@ вычисляем полученную цифру на текущем разряде
-		res_byte_=res_byte_ mod 16
-		!@ записываем полученную цифру в результат
-		$result=$mid($hex_, res_byte_+1, 1)+$result
-	end
-	if last_byte_>0:
-		!@ если после всех итерраций осталось число в переполнении
-		!@ Это число ставим самым верхним разрядом
-		$result=$mid($hex_, last_byte_+1, 1)+$result	
-	end
-	run_=0	& !@ прерываем внешний цикл
+local first_pos_, second_pos_ = len($first_add_), len($second_add_)
+local carry_, first_digit_, second_digit_, digit_sum_
+$result=''
+!@ складываем разряды справа налево; отсутствующие разряды считаем нулевыми
+loop while first_pos_>0 or second_pos_>0:
+	first_digit_=0 & if first_pos_>0: first_digit_=instr($hex_, $mid($first_add_,first_pos_,1))-1
+	second_digit_=0 & if second_pos_>0: second_digit_=instr($hex_, $mid($second_add_,second_pos_,1))-1
+	digit_sum_=first_digit_+second_digit_+carry_
+	carry_=digit_sum_/16
+	digit_sum_=digit_sum_ mod 16
+	$result=$mid($hex_, digit_sum_+1, 1)+$result
+	first_pos_-=1
+	second_pos_-=1
+end
+!@ добавляем старший разряд, если после сложения осталось переполнение
+if carry_>0:
+	$result=$mid($hex_, carry_+1, 1)+$result
 end
 --- em.hex.add ---------------------------------
 !@pp:endif
