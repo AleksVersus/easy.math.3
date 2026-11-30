@@ -2,125 +2,65 @@ QSP-Game Функция деления любого числа на любое.
 
 !@ $0 - делимое, только текстовое
 !@ $1 - делитель, только текстовое
-!@ #2 - точность 1 -целые- 10 десятые доли, 100 сотые, 1000 - тысячные.
+!@ #2 - точность: 1 - целые, 10 - десятые, 100 - сотые, 1000 - тысячные; по умолчанию 1000.
 !@ $r - частное, текстовое значение
 !@pp:if(em_div):include
 # em.div
-local minus, $int, $fract, $divident, $divisor, $res, $approx, digit, $subtract
-$args[0]=@em.dz($args[0],1)
-$args[1]=@em.dz($args[1],1)
-if args[2]<1: args[2]=1000
-!@ получаем знак
-if instr($args[0],'-')=1: $args[0]=$mid($args[0],2) & minus=1-minus
-if instr($args[1],'-')=1: $args[1]=$mid($args[1],2) & minus=1-minus
-!@ выставляем метку знака
-if minus=1: $minus='-' else $minus=''
-!@ делим на целую и дробную часть
-!@ делимое
-if instr($args[0],'.')<>0:
-	$int[0]=$mid($args[0],1,instr($args[0],'.')-1)
-	$fract[0]=$mid($args[0],instr($args[0],'.')+1)
-else:
-	$int[0]=$args[0]
-	$fract[0]=''
-end
-fract_len[0]=len($fract[0])
-	!@ делитель
-if instr($args[1],'.')<>0:
-	$int[1]=$mid($args[1],1,instr($args[1],'.')-1)
-	$fract[1]=$mid($args[1],instr($args[1],'.')+1)
-else:
-	$int[1]=$args[1]
-	$fract[1]=''
-end
-fract_len[1]=len($fract[1])
-!@ приводим дробную часть к одной длине
-if fract_len[1]>fract_len[0]:
-	!@ если длина дробной части делителя больше, приводим длину делимого к ней
-	$fract[0]+=@em.zero(fract_len[1]-fract_len[0])
-else
-	!@ в противном случае приводим длину делителя к делимому
-	$fract[1]+=@em.zero(fract_len[0]-fract_len[1])
-end
-!@ теперь можно подготовить оба числа к работе с ними, как с целыми
-$divident=$int[0]+$fract[0]
-$divisor=$int[1]+$fract[1]
-!@ результат будем записывать в переменную:
-$res='0'
-!@ первое приближение для вычисления
-$approx=$mid($divident,1,len($divisor))
-$divident=$mid($divident,len($divisor)+1)
-digit=0
-loop local i=args[2] while i>0:
-	$subtract=@em.byte.dev('0'+$approx,'0'+$divisor)
-	if instr($subtract,'9')=1:
-		!@ если при попытке вычесть из приближения делитель, получается отрицательный результат
-		!@ переходим к следующему разряду, т.е.
-		$res+=$str(digit)	& !@ набраную цифру приписываем к результату
-		digit=0
-		if len($divident)>0:
-			!@ если есть из чего набирать числа, добираем следующую цифру
-			$approx+=$mid($divident,1,1)
-			$divident=$mid($divident,2)
-		else
-			if instr($res,'.')=0: $res+='.'
-			$approx+='0'
-		end
-		if instr($res,'.')<>0: i/=10
-	else
-		!@ если при попытке вычесть получаем положительный результат
-		digit+=1	& !@ увеличиваем набираемую цифру
-		$approx=$mid($subtract,2)	& !@ приближение теперь равно вычитанию
+local $sign_, $dividend_, $divisor_, $quotient_, $remainder_, $difference_
+local negative_=0
+local accuracy_, digits_, dividend_len_, total_len_, pos_, digit_, run_
+local dividend_fract_len_, divisor_fract_len_, scale_, dot_pos_
+$dividend_=@em.dz($args[0],1)
+$divisor_=@em.dz($args[1],1)
+accuracy_=args[2]
+if accuracy_<1: accuracy_=1000
+digits_=len($str(accuracy_))-1
+!@ extract signs
+if instr($dividend_,'-')=1: $dividend_, negative_ = $mid($dividend_,2), 1-negative_
+if instr($divisor_,'-')=1: $divisor_, negative_ = $mid($divisor_,2), 1-negative_
+!@ align fractional parts and convert both operands to integers
+dot_pos_=instr($dividend_,'.')
+dividend_fract_len_=iif(dot_pos_=0,0,len($dividend_)-dot_pos_)
+dot_pos_=instr($divisor_,'.')
+divisor_fract_len_=iif(dot_pos_=0,0,len($divisor_)-dot_pos_)
+scale_=max(dividend_fract_len_,divisor_fract_len_)
+$dividend_=$replace($dividend_,'.')+@em.zero(scale_-dividend_fract_len_)
+$divisor_=$replace($divisor_,'.')+@em.zero(scale_-divisor_fract_len_)
+!@ perform long division one output digit at a time
+$quotient_=''
+$remainder_='0'
+dividend_len_=len($dividend_)
+total_len_=dividend_len_+digits_
+loop pos_=1 while pos_<=total_len_ step pos_+=1:
+	if pos_=dividend_len_+1 and digits_>0: $quotient_+='.'
+	if pos_<=dividend_len_:
+		$remainder_+=$mid($dividend_,pos_,1)
+	else:
+		$remainder_+='0'
 	end
+	digit_=0
+	run_=1
+	loop while run_=1 and digit_<9:
+		$difference_=@em.byte.dev('0'+$remainder_,'0'+$divisor_)
+		!@ a negative subtraction result starts with 9
+		if instr($difference_,'9')=1:
+			run_=0
+		else:
+			$remainder_=$mid($difference_,2)
+			digit_+=1
+		end
+	end
+	$quotient_+=$str(digit_)
 end
-$result=$minus+@em.dz($res)
+if negative_=1: $sign_='-' else $sign_=''
+$result=$sign_+@em.dz($quotient_)
 --- em.div ---------------------------------
 !@pp:endif
 
-minus - знак, а так же метка знака $minus
-$int - целая часть числа
-$fract - дробная часть числа
-fract_len — длина дробной части
-$divident - делимое
-$divisor - делитель
-$res - результат
-$approx - приближение
+Функция использует функции em.dz, em.byte.dev и em.zero.
 
-Вариант функции для ускорения вычислений (есть ограничения на значения аргументов):
-
-!@ # em.div
-!@ local maximal, $divident, $divisor, accuracy
-!@ $divident=@em.dz($args[0],1)
-!@ $divisor=@em.dz($args[1],1)
-!@ accuracy = args[2]
-!@ maximal=max(@em.divdigs($divident),@em.divdigs($divisor))
-!@ divident = @em.undiv($divident,maximal)
-!@ dividsor = @em.undiv($divisor,maximal)
-!@ $result=@em.indiv(divident,divisor,accuracy)
-!@ --- em.div ---------------------------------
-
-Это давало повышенную скорость работы. Где-то в 10 раз быстрее. Однако это и накладывало некоторые ограничения на аргументы. Например, старая версия функции неверно вычисляла вот такие значения:
-$func('em.div','3123.869504',"3.7",1000000)
-= -316.512916
-
-Теперь ограничение связано только с числом знаков после запятой, до которого можно выполнить вычисления.
-= 844.289055
-
-Функция использует функции em.dz em.byte.dev и em.zero
-
-!@pp:if(em_add!=True):off
+!@pp:if(em_div!=True):off
 !@pp:var(em_dz)
 !@pp:var(em_zero)
 !@pp:var(em_byte_dev)
 !@pp:endif
-
-@em.div('9.05',"-9",10000)		& !@ '-1.0055'
-@em.div('9.05','-9.05',10000)	& !@ '-1'
-@em.div('9.05',"10")			& !@ '0.905'
-@em.div('9.05',"9.55",10000)	& !@ '0.9476'
-@em.div('9.99',"9.999",10000)	& !@ '0.999'
-@em.div('9.99',"9.999",1000000)	& !@ '0.999099'
-@em.div('-1.69',"1.3",10000)	& !@ '-1.3'
-@em.div('1.69',"1.3",10000)		& !@ '1.3'
-@em.div('-1.69',"-1.3",10000)	& !@ '1.3'
-@em.div('1.69',"-1.3",10000)	& !@ '-1.3'

@@ -1,0 +1,54 @@
+QSP-Game Перемножает несколько чисел любой длины.
+
+!@ $0 ... $18 - девятнадцать множителей. Могут быть переданы в числовом виде (для QSP 5.7.0 в пределах [-2147483648 ... 2147483647]).
+!@ $r - всегда текстовое значение.
+!@pp:if(em_mult):include
+# em.mult
+!@ normalize factors and remove signs and decimal points
+local $sign_, $product_, $partial_, $number_
+local negative_=0
+local fract_len_=0
+local dot_pos_, i, count_, column_, column_count_, j, end_, sum_, carry_
+loop i,count_=0,arrsize('args') while i<count_ step i+=1:
+	$number_=$args[i]
+	if $number_='': $number_=$str(args[i])
+	if $number_='0': $result='0' & exit
+	if instr($number_,'-')=1:
+		$number_=$mid($number_,2)
+		negative_=1-negative_
+	end
+	dot_pos_=instr($number_,'.')
+	if dot_pos_<>0:
+		fract_len_+=len($number_)-dot_pos_
+		$number_=$replace($number_,'.')
+	end
+	$args[i]=$number_
+end
+!@ multiply normalized integer strings column by column
+$product_=$args[0]
+loop i,count_=1,arrsize('args') while i<count_ step i+=1:
+	$partial_=''
+	carry_=0
+	loop column_,column_count_=0,len($product_)+len($args[i])-1 while column_<column_count_ step column_+=1:
+		sum_=carry_
+		loop j,end_=max(0,column_-len($args[i])+1),min(column_,len($product_)-1) while j<=end_ step j+=1:
+			sum_+=val($mid($product_,len($product_)-j,1))*val($mid($args[i],len($args[i])-column_+j,1))
+		end
+		$partial_=$str(sum_ mod 10)+$partial_
+		carry_=sum_/10
+	end
+	if carry_>0: $partial_=$str(carry_)+$partial_
+	$product_=$partial_
+end
+!@ restore sign and decimal point
+if negative_=1: $sign_='-' else $sign_=''
+loop while len($product_)<=fract_len_: $product_='0'+$product_
+$result=@em.dz($sign_+$mid($product_,1,len($product_)-fract_len_)+'.'+$mid($product_,len($product_)-fract_len_+1))
+--- em.mult ---------------------------------
+!@pp:endif
+
+Функция использует функцию em.dz.
+
+!@pp:if(em_mult!=True):off
+!@pp:var(em_dz)
+!@pp:endif
