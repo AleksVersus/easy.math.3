@@ -276,6 +276,17 @@ if 0:
 			])
 		})
 
+	elseif $args[0]='em.str.slice':
+		$result = $dyneval({
+			$result = $str([
+				@em.str.slice('abcdefg'),
+				@em.str.slice('abcdefghijklmnopqrstuvwxyz', -4, -1),
+				@em.str.slice('abcdefghijklmnopqrstuvwxyz', 15, 19),
+				@em.str.slice('abcdefghijklmnopqrstuvwxyz', 10, -10),
+				@em.str.slice('abcdefghijk', 10, -10)
+			])
+		})
+
 	elseif $args[0]='em.str.thin':
 		$result=$dyneval({
 			$result = $str([

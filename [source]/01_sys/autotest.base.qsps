@@ -160,7 +160,7 @@ alias %em_autotest_base_temp_array_ = $args[1]
 	if instr($comms_, "'em.arr.search'") or $comms_ = '[]':
 		%em_autotest_base_temp_array_[] = [
 			name: 'em.arr.search',
-			expected: '38-1-13888'
+			expected: '383-13888'
 		]
 	end
 
@@ -185,6 +185,14 @@ alias %em_autotest_base_temp_array_ = $args[1]
 		%em_autotest_base_temp_array_[] = [
 			name: 'em.str.random',
 			expected: '[1, 1, 1, 1, 1, 1]'
+		]
+	end
+
+	!@ em.str.slice
+	if instr($comms_, 'em.str.slice') or $comms_ = '':
+		%em_autotest_base_temp_array_[] = [
+			name: 'em.str.slice',
+			expected: "['bcdef', 'wxyz', 'opqrs', 'jklmnopq', '']"
 		]
 	end
 

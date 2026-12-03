@@ -1,4 +1,4 @@
-QSP-Game Расширенный $mid
+QSP-Game Срез строки.
 
 !@ $0 - строка текста
 !@ #1 - верхняя граница, номер символа. Может быть отрицательным.
@@ -12,9 +12,12 @@ if end_ = 0: end_ = -2
 !@ если номер передан, как отрицательное число, вычисляем его как положительное
 if start_ < 0: start_ = len($string_) + 1 + start_
 if end_ < 0: end_ = len($string_) + 1 + end_
-if start_ < 0: end_ += start_
-if start_ > len($string_) or end_ < 0: $result = '' & exit
-!@ в конце концов вычисляем результат
+!@ приводим границы к допустимому диапазону (1 … длина строки)
+if start_ < 1: start_ = 1
+if end_ > len($string_): end_ = len($string_)
+!@ если границы не перекрываются — пустой результат
+if start_ > len($string_) or end_ < 1 or start_ > end_: $result = '' & exit
+!@ в конце концов вычисляем результат (конец среза включительно)
 $result = $mid($string_, start_, end_ - start_ + 1)
 --- em.str.slice ---------------------------------
 !@pp:endif
@@ -22,8 +25,3 @@ $result = $mid($string_, start_, end_ - start_ + 1)
 Функция расширяет возможности `$mid`, позволяя указывать номера символов:
 с какого по какой вырезать из строки. Можно указывать отрицательные номера,
 тогда они считаются от конца строки.
-
-@em.str.slice('abcdefg') & ! bcdef
-@em.str.slice('abcdefghijklmnopqrstuvwxyz', -4, -1) & ! wxyz
-@em.str.slice('abcdefghijklmnopqrstuvwxyz', 15, 19) & ! opqrs
-@em.str.slice('abcdefghijklmnopqrstuvwxyz', 10, -10) & ! jklmnopq
