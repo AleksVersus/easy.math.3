@@ -85,6 +85,7 @@ elseif instr($lcase($cmdline_),'autotest') = 1 and loc('em.autotest.self'):
 				elseif $args[0] = 'start-iteration': try_ += 1
 				elseif $args[0] = 'func-not-exist': *pl "Func '<<func_name_>>' not exist." & fail_ += 1
 				elseif $args[0] = 'err-signal': *pl "Func '<<func_name_>>': unexpected result." & fail_ += 1
+				!@ elseif $args[0] = 'compile-all': *pl "<<func_name_>>:	e[<<e_>>]	o[<<o_>>]"
 				elseif $args[0] = 'compile': *pl "<<func_name_>>:	e[<<e_>>]	o[<<o_>>]"
 			end
 		}

@@ -303,6 +303,20 @@ if 0:
 			])
 		})
 
+	elseif $args[0]='em.str.widetrim':
+		$result = $dyneval({
+			local $text_
+			$text_ = "    
+   
+   первая строка 1    
+вторая строка 2
+    
+  третья строка
+   
+       "
+			$result = $str([@em.str.widetrim($text_), @em.str.widetrim($text_,'[strip]')])
+		})
+
 	elseif $args[0]='em.zero':
 		$result=$dyneval({
 			$result = $str([

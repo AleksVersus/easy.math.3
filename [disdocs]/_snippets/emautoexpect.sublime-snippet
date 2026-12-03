@@ -1,0 +1,15 @@
+<snippet>
+	<content><![CDATA[
+!@ em.${1:this}
+if instr(\$comms_, "'em.${1:this}'") or \$comms_ = '[]':
+	%em_autotest_base_temp_array_[] = [
+		name: 'em.${1:this}'
+		expected: "${2:result}"
+	]
+end
+]]></content>
+	<!-- Optional: Set a tabTrigger to define how to trigger the snippet -->
+	<tabTrigger>emautoexpect</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<scope>source.qsp</scope>
+</snippet>
