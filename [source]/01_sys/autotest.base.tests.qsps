@@ -200,20 +200,18 @@ if 0:
 
 	elseif $args[0]='em.byte.add':
 		$result=$dyneval({
-			$result = ''
-			$result += @em.byte.add(998765,273)
-			$result += @em.byte.add('9987Y5','-273')
-			$result += @em.byte.add('999999','6273')
-			$result += @em.byte.add('998705','5773')
+			$result = $str([
+				@em.byte.add(998765,273), @em.byte.add('9987Y5','-273'),
+				@em.byte.add('999999','6273'), @em.byte.add('998705','5773')
+			])
 		})
 
 	elseif $args[0]='em.byte.dev':
 		$result=$dyneval({
-			$result = ''
-			$result += @em.byte.dev(998765,273)
-			$result += @em.byte.dev('9987Y5','-273')
-			$result += @em.byte.dev('999999','6273')
-			$result += @em.byte.dev('998705','5773')
+			$result = $str([
+				@em.byte.dev(998765,273), @em.byte.dev('9987Y5','-273'),
+				@em.byte.dev('999999','6273'), @em.byte.dev('998705','5773')
+			])
 		})
 
 !@ --------------------------------------- Операции логические -------------------------------------

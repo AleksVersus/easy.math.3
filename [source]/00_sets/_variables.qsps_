@@ -41,9 +41,9 @@ QSP-Game Список меток для всех функций библиоте
 !@pp:var(em_str_widetrim)
 !@pp:var(em_zero)
 Операции с шестнадцатеричными числами
-!@pp:var(em_col_inv)
 !@pp:var(em_col_add)
 !@pp:var(en_col_in_rgb)
+!@pp:var(em_col_inv)
 !@pp:var(em_dec_in_col)
 !@pp:var(em_dec_in_hex)
 !@pp:var(em_hex_add)
@@ -63,6 +63,7 @@ QSP-Game Список меток для всех функций библиоте
 !@pp:var(em_arr_fill_strt)
 !@pp:var(em_arr_find)
 !@pp:var(em_arr_restand)
+!@pp:var(em_arr_summ)
 Операции с целыми числами
 !@pp:var(em_abs)
 !@pp:var(em_digs)
@@ -70,7 +71,6 @@ QSP-Game Список меток для всех функций библиоте
 !@pp:var(em_exp)
 !@pp:var(em_log)
 !@pp:var(em_random)
-!@pp:var(em_arr_summ)
 Операции с координатной сеткой
 !@pp:var(em_map_cell_get_coords)
 Операции с html
@@ -78,7 +78,7 @@ QSP-Game Список меток для всех функций библиоте
 !@pp:var(em_html_clr_pref)
 Операции с кортежами
 !@pp:var(em_tpl_get)
-!@pp:var(em_tpl_unzip)
+!@pp:var(em_str_to_tpl)
 
 Символ разделения значений в кортеже ""
 Числовые переменные принимают значения от -2147483647 до 2147483647

@@ -1,6 +1,8 @@
 QSP-Game Преобразование строки в кортеж
 
 !@ $0 - строка должна уже быть получена из кортежа
+!@pp:if(em_str_to_tpl):include
 # em.str.to_tpl
 %result = %dyneval("%result = <<$args[0]>>")
 --- em.str.to_tpl ---------------------------------
+!@pp:endif
