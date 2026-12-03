@@ -27,6 +27,7 @@ loop local i, s = 0, arrsize('funcs_') while i < s step i += 1:
 					loop local j,s = 1, max(len(funcs_[i].expected),len(obtained_)) while j <= s step j += 1:
 						f = $mid(funcs_[i].expected,j,1)
 						r = $mid(obtained_,j,1)
+						dynamic format_, 'compile-all', [$str(j), r, f]
 						if f <> r: dynamic format_, 'compile', [$str(j), r, f]
 					end
 				}

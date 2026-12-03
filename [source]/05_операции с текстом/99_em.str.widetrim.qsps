@@ -1,7 +1,8 @@
 QSP-Game Функция похожа на функцию TRIM. Она удаляет прилегающие символы пробелов, табуляций и переводов строк. Так же функция позволяет убирать все символы преформатирования из текста.
 
-!@ $0 - обрабатываемый текст
+!@ $0 - обрабатываемый текст.
 !@ $1 - управляющее слово: [strip].
+!@ $r - обрезанный текст.
 !@pp:if(em_str_widetrim):include
 # em.str.widetrim
 $args[1] = $lcase($args[1])	& !@ переводим в нижний регистр
@@ -17,35 +18,35 @@ end
 if instr($args[1],'[strip]')<>0: strip_it_ = 1	& !@ выставляем добавленную команду
 $result=""
 loop while arrsize('$em_str_widetrim_temp_array_')>0:
-	if strip_it_: $em_str_widetrim_temp_array_[0] = $trim($em_str_widetrim_temp_array_[0])
+	if strip_it_:
+		$em_str_widetrim_temp_array_[0] = $trim($em_str_widetrim_temp_array_[0])
+	elseif strcomp(
+		$mid($em_str_widetrim_temp_array_[0], len($em_str_widetrim_temp_array_[0]), 1), '\r'):
+		!@ регулярка '.+' захватывает все символы, включая \r, и исключая \n.
+		!@ Поэтому \r нужно вычищать:
+		$em_str_widetrim_temp_array_[0] = $mid(
+			$em_str_widetrim_temp_array_[0], 1, len($em_str_widetrim_temp_array_[0]) - 1)
+	end
 	$result += $em_str_widetrim_temp_array_[0]
 	if arrsize('$em_str_widetrim_temp_array_')>1: $result += @em.RN
 	killvar '$em_str_widetrim_temp_array_',0
 end
-$result = $mid($result,1,len($result)-1)
 --- em.str.widetrim ---------------------------------
 !@pp:endif
 
-$text="    
-   
-   первая строка 1    
-вторая строка 2
-   
-  третья строка
-   
-       "
+! # em.str.widetrim.comp
+! local char_
+! showstat 1
+! usehtml=0
+! pl 'string <<count>>: [<<$args[0]>>]'
+! loop local i, s = 1, len($args[0]) while i<=s step i+=1:
+	! char_ = $mid($args[0],i,1)
+	! p '[<<char_>>[\r:<<strcomp(char_, "\r")>>][\n:<<strcomp(char_, "\n")>>][\t:<<strcomp(char_, "\t")>>]]'
+! end
+! pl
+! count += 1
+! --- em.str.widetrim.comp ---------------------------------
 
-">"+@em.str.widetrim($text)+"<"
-! "   первая строка 1    
-вторая строка 2
-   
-  третья строка"
-
-">"+@em.str.widetrim($text,'[strip]')+"<"
-! "первая строка 1
-вторая строка 2
-
-третья строка"
 
 аналогичная, только более быстрая функция. Не имеет настроек. Просто чистит строки от преформатирования
 

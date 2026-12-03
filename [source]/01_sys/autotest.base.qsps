@@ -189,7 +189,7 @@ alias %em_autotest_base_temp_array_ = $args[1]
 	end
 
 	!@ em.str.slice
-	if instr($comms_, 'em.str.slice') or $comms_ = '':
+	if instr($comms_, "'em.str.slice'") or $comms_ = '[]':
 		%em_autotest_base_temp_array_[] = [
 			name: 'em.str.slice',
 			expected: "['bcdef', 'wxyz', 'opqrs', 'jklmnopq', '']"
@@ -201,6 +201,20 @@ alias %em_autotest_base_temp_array_ = $args[1]
 		%em_autotest_base_temp_array_[] = [
 			name: 'em.str.thin',
 			expected: "['п р о ф е с с у р а', 'п|р|о|ф|е|с|с|у|р|а', 'п|р|о|ф|е|с|с|у|р|а|', '|п|р|о|ф|е|с|с|у|р|а', '|п|р|о|ф|е|с|с|у|р|а|', 'про|фес|сур|а', 'п|роф|есс|ура', '|про|фес|сур|а', 'пр|оф|ес|су|ра|', '||п||р||о||ф||е||с||с||у||р||а||']"
+		]
+	end
+
+	!@ em.str.widetrim
+	if instr($comms_, "'em.str.widetrim'") or $comms_ = '[]':
+		%em_autotest_base_temp_array_[] = [
+			name: 'em.str.widetrim',
+			expected: "['   первая строка 1    
+вторая строка 2
+    
+  третья строка', 'первая строка 1
+вторая строка 2
+
+третья строка']"
 		]
 	end
 
