@@ -41,12 +41,12 @@ QSP-Game соединяет массив индексов и исходный м
 if no ($args[0] and $args[1] and $args[2]): msg 'em.arr.attach: Wrong array name → 0:''<<$args[0]>>'', 1:''<<$args[1]>>'' 2:<<$args[2]>>' & exit
 !@pp:endif
 args[21] = arrsize($args[1])
-alias %em_arr_concatenate_temp_ = $args[0]
-killvar '%em_arr_concatenate_temp_'
+alias %em_arr_attach_temp_ = $args[0]
+killvar '%em_arr_attach_temp_'
 loop args[24] = 0 while args[24] < args[21] step args[24] += 1:
 	args[22] = arrkey($args[2], args[24])
 	!@ новая ячейка
-	%em_arr_concatenate_temp_[args[24]] = [
+	%em_arr_attach_temp_[args[24]] = [
 		arritem($args[1], args[24]), arritem($args[2], args[24]), args[22]]
 end
 --- em.arr.attach ---------------------------------

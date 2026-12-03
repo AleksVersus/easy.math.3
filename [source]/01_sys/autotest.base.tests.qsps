@@ -560,7 +560,8 @@ if 0:
 			$result = $str(%arrpack('em_result'))
 		})
 
-	$result=$dyneval({
+	elseif $args[0]='em.arr.attach':
+		$result=$dyneval({
 			local old_mass, arr_mass, em_result
 			unpackarr 'old_mass', [967, 629, 541, 290, 852, 334, 318, 529 ]
 			unpackarr 'arr_mass', [голова:23, плечи:34, 'грудь', 'живот',
