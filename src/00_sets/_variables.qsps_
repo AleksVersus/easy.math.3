@@ -56,6 +56,7 @@ QSP-Game Список меток для всех функций библиоте
 !@pp:var(em_fewarrs_print)
 !@pp:var(em_arr_clear)
 !@pp:var(em_arr_concatenate)
+!@pp:var(em_arr_attach)
 !@pp:var(em_arr_enumerate)
 !@pp:var(em_arr_few_kill)
 !@pp:var(em_arr_fill)
