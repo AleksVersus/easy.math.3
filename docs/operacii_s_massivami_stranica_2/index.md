@@ -51,8 +51,8 @@ old_mass[7]=565; %em_array[7]=[565,7]
 
 Множественное удаление элементов массива.
 
-- `$0` - - название массива, в который нужно объединить остальные (только с префиксом '%').
-``$args[`1 ... 18`]`` - индексы строковые, числовые, кортежи.
+- `$0` - имя массива, из которого нужно удалить элементы.
+- `1` ... `18` - индексы удаляемых элементов; допускаются строковые, числовые значения и кортежи индексов.
 
 **_Результат работы функции:_**
 
@@ -281,15 +281,15 @@ mass[7]=272
 <table class="Monokai-Command-Table">
 <tbody><tr>
 <td><span class="Monokai-UnFunc">@em.arr.fill_rand</span><span class="Monokai-Qbracket">(<span class="Monokai-String">'old_mass'</span>,<span class="Monokai-Numeric">8</span>)</span></td>
-<td style="vertical-align: top;"><span class="Monokai-Comment">&nbsp;&nbsp;&nbsp;(0) Генерируем значения опорного массива (для примера)</span></td>
+<td style="vertical-align: top"><span class="Monokai-Comment">&nbsp;&nbsp;&nbsp;(0) Генерируем значения опорного массива (для примера)</span></td>
 </tr>
 <tr>
 <td><span class="Monokai-UnFunc">@em.arr.sort</span><span class="Monokai-Qbracket">(<span class="Monokai-String">'old_mass'</span>,<span class="Monokai-String">0</span>,<span class="Monokai-String">'em_array'</span>)</span></td>
-<td style="vertical-align: top;"><span class="Monokai-Comment">&nbsp;&nbsp;&nbsp;(1) Сортировка значений в опорном массиве</span></td>
+<td style="vertical-align: top"><span class="Monokai-Comment">&nbsp;&nbsp;&nbsp;(1) Сортировка значений в опорном массиве</span></td>
 </tr>
 <tr>
 <td><span class="Monokai-UnFunc">@em.arr.restand</span><span class="Monokai-Qbracket">(<span class="Monokai-String">'$arr_mass'</span>,<span class="Monokai-String">'em_array'</span>,<span class="Monokai-String">$new_mass'</span></span><span class="Monokai-Qbracket">)</span></td>
-<td style="vertical-align: top;"><span class="Monokai-Comment">&nbsp;&nbsp;&nbsp;(2) Перетасовка значений из исходного массива в соответствии с данными из массива фиксации позиций</span></td>
+<td style="vertical-align: top"><span class="Monokai-Comment">&nbsp;&nbsp;&nbsp;(2) Перетасовка значений из исходного массива в соответствии с данными из массива фиксации позиций</span></td>
 </tr>
 </tbody></table>
 <p class="avs-article-p"></p>
@@ -310,53 +310,53 @@ mass[7]=272
 </tr>
 <tr>
 <td class="Monokai-Table__Cell">
-$arr_mass[0]=голова<br>
-$arr_mass[1]=плечи<br>
-$arr_mass[2]=грудь<br>
-$arr_mass[3]=живот<br>
-$arr_mass[4]=бёдра<br>
-$arr_mass[5]=колени<br>
-$arr_mass[6]=икры<br>
+$arr_mass[0]=голова<br />
+$arr_mass[1]=плечи<br />
+$arr_mass[2]=грудь<br />
+$arr_mass[3]=живот<br />
+$arr_mass[4]=бёдра<br />
+$arr_mass[5]=колени<br />
+$arr_mass[6]=икры<br />
 $arr_mass[7]=ступни
 </td>
 <td class="Monokai-Table__Cell">
-old_mass[0]=722<br>
-old_mass[1]=136<br>
-old_mass[2]=788<br>
-old_mass[3]=177<br>
-old_mass[4]=780<br>
-old_mass[5]=97<br>
-old_mass[6]=649<br>
+old_mass[0]=722<br />
+old_mass[1]=136<br />
+old_mass[2]=788<br />
+old_mass[3]=177<br />
+old_mass[4]=780<br />
+old_mass[5]=97<br />
+old_mass[6]=649<br />
 old_mass[7]=75
 </td>
 <td class="Monokai-Table__Cell">
-old_mass[0]=75<br>
-old_mass[1]=97<br>
-old_mass[2]=136<br>
-old_mass[3]=177<br>
-old_mass[4]=649<br>
-old_mass[5]=722<br>
-old_mass[6]=780<br>
+old_mass[0]=75<br />
+old_mass[1]=97<br />
+old_mass[2]=136<br />
+old_mass[3]=177<br />
+old_mass[4]=649<br />
+old_mass[5]=722<br />
+old_mass[6]=780<br />
 old_mass[7]=788
 </td>
 <td class="Monokai-Table__Cell">
-em_array[0]=7<br>
-em_array[1]=5<br>
-em_array[2]=1<br>
-em_array[3]=3<br>
-em_array[4]=6<br>
-em_array[5]=0<br>
-em_array[6]=4<br>
+em_array[0]=7<br />
+em_array[1]=5<br />
+em_array[2]=1<br />
+em_array[3]=3<br />
+em_array[4]=6<br />
+em_array[5]=0<br />
+em_array[6]=4<br />
 em_array[7]=2
 </td>
 <td class="Monokai-Table__Cell">
-$new_mass[0]=ступни<br>
-$new_mass[1]=колени<br>
-$new_mass[2]=плечи<br>
-$new_mass[3]=живот<br>
-$new_mass[4]=икры<br>
-$new_mass[5]=голова<br>
-$new_mass[6]=бёдра<br>
+$new_mass[0]=ступни<br />
+$new_mass[1]=колени<br />
+$new_mass[2]=плечи<br />
+$new_mass[3]=живот<br />
+$new_mass[4]=икры<br />
+$new_mass[5]=голова<br />
+$new_mass[6]=бёдра<br />
 $new_mass[7]=грудь
 </td>
 </tr>
@@ -365,17 +365,13 @@ $new_mass[7]=грудь
 
 ## em.arr.summ
 
-Функция предназначена для суммирования значений всех элементов массива. Причём суммироваться будут даже элементы, индексируемые через текстовые значения.
+Функция обрабатывает все элементы массива: числовые значения суммирует, текстовые склеивает, а кортежи объединяет в один кортеж. Числовые элементы индексируются по порядку, включая элементы с текстовыми ключами.
 
-Используйте только для заведомо малых значений - функция корректно работает с числами, укладывающимися в определённые интервалы.
+- `$0` - имя массива (текстовое значение).
+- `$1` - разделитель, который будет вставляться между значениями, если склеиваются значения элементов текстового массива. По умолчанию пробел. Склейка без разделителя через передачу `/se`.
 
-- `$0` - — имя массива (текстовое значение).
-`$1` — разделитель, который будет вставляться между значениями, если склеиваются значения элементов текстового массива. По умолчанию пробел. Склейка без разделителя через передачу `/se`.
-
-Результатом работы функции может быть число или текст, в зависимости от того, сумму числового или текстового массива вы хотите получить. Значения массива при этом не изменяются.
+- `r` - Результатом работы функции может быть значение любого типа, в зависимости от того, сумму какого массива вы хотите получить. Значения массива при этом не изменяются.
 
 ```qsp
-@em.summ('mass1')
+@em.arr.summ('mass1')
 ```
-
-

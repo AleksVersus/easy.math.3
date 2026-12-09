@@ -1,7 +1,7 @@
 ---
 sidebar-position: 6
 customProps:
-  page-number: "0-78"
+  page-number: 0-78
 ---
 
 # Операции над шестнадцатеричными числами
@@ -74,50 +74,50 @@ customProps:
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#ffffff;background-color:#000000;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #ffffff; background-color: #000000; width: 50%">
                 #000000
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000000;background-color:#ffffff;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000000; background-color: #ffffff; width: 50%">
                 #ffffff
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000000;background-color:#ffffff;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000000; background-color: #ffffff; width: 50%">
                 #ffffff
             </td>
-            <td class="Monokai-Table__Cell" style="color:#ffffff;background-color:#000000;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #ffffff; background-color: #000000; width: 50%">
                 #000000
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#238C90;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #238C90; width: 50%">
                 #238c90
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#dc736f;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #dc736f; width: 50%">
                 #dc736f
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#902B10;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #902B10; width: 50%">
                 #902b10
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#6fd4ef;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #6fd4ef; width: 50%">
                 #6fd4ef
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#C7C000;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #C7C000; width: 50%">
                 #c7c000
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#383fff;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #383fff; width: 50%">
                 #383fff
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#07C701;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #07C701; width: 50%">
                 #07c701
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000;background-color:#f838fe;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000; background-color: #f838fe; width: 50%">
                 #f838fe
             </td>
         </tr>
@@ -137,18 +137,18 @@ customProps:
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000000;background-color:#c7c00084;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000000; background-color: #c7c00084; width: 50%">
                 #c7c00084
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000000;background-color:#383fff84;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000000; background-color: #383fff84; width: 50%">
                 #383fff84
             </td>
         </tr>
         <tr>
-            <td class="Monokai-Table__Cell" style="color:#000000;background-color:#07c7014d;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000000; background-color: #07c7014d; width: 50%">
                 #07c7014d
             </td>
-            <td class="Monokai-Table__Cell" style="color:#000000;background-color:#f838fe4d;width:50%;">
+            <td class="Monokai-Table__Cell" style="color: #000000; background-color: #f838fe4d; width: 50%">
                 #f838fe4d
             </td>
         </tr>
