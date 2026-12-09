@@ -6,7 +6,7 @@ customProps:
 
 ### Работа с HTML
 
-#### em.html.clr_pref
+## em.html.clr_pref
 
 Очищает html-разметку от преформатирования.
 
@@ -49,7 +49,7 @@ $html = {
 <qhtml><table border=1><tr><td width=25% bgcolor=#ffffee>Некий текст</td><td>Ещё текст</td></tr><tr><td width=25% bgcolor=#ffffee>Вторая строка</td><td>12345677< ></td></tr></table></qhtml>
 ```
 
-#### em.html.to_mnemonics
+## em.html.to_mnemonics
 
 Замена в тексте с html-разметкой символов `<`, `>` и `&` на мнемоники `&lt;`, `&gt;` и `&amp;` соответственно.
 
