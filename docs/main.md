@@ -104,9 +104,8 @@ $FUNC('em.foo',<аргумент_0>,<аргумент_1>,<аргумент_2>,<�
 - [em.str.in_regexp](vspomogatelnye_funkcii/index.md#em.str_in.regexp) - преобразует обычную строку к регулярному выражению, экранируя символы, являющиеся в регулярках специальными.
 - [em.tag.get_cont](vspomogatelnye_funkcii/index.md#em.tag.get_cont) - получает значение сдвоенного тега.
 - [em.tag.get_num](vspomogatelnye_funkcii/index.md#em.tag.get_num) - получает значение одиночного тега.
-- [em.var.get_type](vspomogatelnye_funkcii/index.md#em.var.get_type) - получение типа переменной.
 
-### 2. Операции над вещественными (дробными) числами
+### 2. Операции над рациональными (дробными) числами
 
 - [em.sqrt](operacii_s_drobnymi_chislami/index.md#em.sqrt) - вычисление корня квадратного.
 - [em.add](operacii_s_drobnymi_chislami/index.md#em.add) - вычисление суммы рациональных чисел.
