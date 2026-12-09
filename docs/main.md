@@ -59,11 +59,11 @@ $FUNC('em.foo',<аргумент_0>,<аргумент_1>,<аргумент_2>,<�
 
 ```qsp
 ! не валидный код QSP  
-@em.zero(13)='0000000000000'  
-@em.zero(13,'1')='1111111111111'  
-@em.zero(13,'10')='10101010101010101010101010'  
-@em.zero(13,'a')='aaaaaaaaaaaaa'  
-@em.zero(3,'bla')='blablabla'
+@em.zero(13) = '0000000000000'  
+@em.zero(13,'1') = '1111111111111'  
+@em.zero(13,'10') = '10101010101010101010101010'  
+@em.zero(13,'a') = 'aaaaaaaaaaaaa'  
+@em.zero(3,'bla') = 'blablabla'
 ```
 
 ```qsp
@@ -85,97 +85,97 @@ $FUNC('em.foo',<аргумент_0>,<аргумент_1>,<аргумент_2>,<�
 
 ## История версий
 
-[Просмотреть историю версий](../easy.math/istorija_versij/0-83.html "История версий отдельной страницей")
+[Просмотреть историю версий](istorija_versij/index.md "История версий отдельной страницей")
 
 ## Функции
 
 ### 1. Вспомогательные функции
     
-- [em.dergb](../easy.math/vspomogatelnye_funkcii/0-74.html#rergb) - получает составляющие цвета на основе числового кода цвета QSP.
-- [em.str.get_word](../easy.math/vspomogatelnye_funkcii/0-74.html#em_str_getword) - из строки вида `aaa|bbb|ccc|...|yyy|zzz` вычленяется подстрока, стоящая в указанной позиции.
-- [em.str.in_regexp](../easy.math/vspomogatelnye_funkcii/0-74.html#em_str_in_regexp) - преобразует обычную строку к регулярному выражению, экранируя символы, являющиеся в регулярках специальными.
-- [em.tag.get_cont](../easy.math/vspomogatelnye_funkcii/0-74.html#em_tag_getcont) - получает значение сдвоенного тега.
-- [em.tag.get_num](../easy.math/vspomogatelnye_funkcii/0-74.html#em_tag_getnum) - получает значение одиночного тега.
-- [em.var.get_type](../easy.math/vspomogatelnye_funkcii/0-74.html#em_var_gettype) - получение типа переменной.
+- [em.dergb](vspomogatelnye_funkcii/index.md#em.dergb) - получает составляющие цвета на основе числового кода цвета QSP.
+- [em.str.get_word](vspomogatelnye_funkcii/index.md#em.str.get_word) - из строки вида `aaa|bbb|ccc|...|yyy|zzz` вычленяется подстрока, стоящая в указанной позиции.
+- [em.str.in_regexp](vspomogatelnye_funkcii/index.md#em.str_in.regexp) - преобразует обычную строку к регулярному выражению, экранируя символы, являющиеся в регулярках специальными.
+- [em.tag.get_cont](vspomogatelnye_funkcii/index.md#em.tag.get_cont) - получает значение сдвоенного тега.
+- [em.tag.get_num](vspomogatelnye_funkcii/index.md#em.tag.get_num) - получает значение одиночного тега.
+- [em.var.get_type](vspomogatelnye_funkcii/index.md#em.var.get_type) - получение типа переменной.
 
 ### 2. Операции над вещественными (дробными) числами
 
-- [em.sqrt](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_sqrt) - вычисление корня квадратного.
-- [em.add](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_add) - вычисление суммы рациональных чисел.
-- [em.div](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_div) - вычисление частного от деления рациональных чисел.
-- [em.mult](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_mult) - вычисление произведения рациональных чисел.
-- [em.round](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_round) - округляет рациональное число.
-- [em.simpl](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_simpl) - сравнение рациональных чисел.
-- [em.indiv](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_indiv) - рациональное частное от деления двух целых чисел
-- [em.divdigs](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_divdigs) - получает разрядность дробной части числа
-- [em.dz](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_dz) - отсечение нулей в дробной части числа
-- [em.undiv](../easy.math/operacii_s_drobnymi_chislami/0-75.html#em_undiv) - превращает рациональное число в целое
+- [em.sqrt](operacii_s_drobnymi_chislami/index.md#em.sqrt) - вычисление корня квадратного.
+- [em.add](operacii_s_drobnymi_chislami/index.md#em.add) - вычисление суммы рациональных чисел.
+- [em.div](operacii_s_drobnymi_chislami/index.md#em.div) - вычисление частного от деления рациональных чисел.
+- [em.mult](operacii_s_drobnymi_chislami/index.md#em.mult) - вычисление произведения рациональных чисел.
+- [em.round](operacii_s_drobnymi_chislami/index.md#em.round) - округляет рациональное число.
+- [em.simpl](operacii_s_drobnymi_chislami/index.md#em.simpl) - сравнение рациональных чисел.
+- [em.indiv](operacii_s_drobnymi_chislami/index.md#em.indiv) - рациональное частное от деления двух целых чисел
+- [em.divdigs](operacii_s_drobnymi_chislami/index.md#em.divdigs) - получает разрядность дробной части числа
+- [em.dz](operacii_s_drobnymi_chislami/index.md#em.dz) - отсечение нулей в дробной части числа
+- [em.undiv](operacii_s_drobnymi_chislami/index.md#em.undiv) - превращает рациональное число в целое
 
 ### 3. Логические операции
 
-- [em.byte.add](../easy.math/logicheskie_operacii/0-76.html#em_byte_add) - "логическое" сложение
-- [em.byte.dev](../easy.math/logicheskie_operacii/0-76.html#em_byte_dev) - "логическое" вычитание
+- [em.byte.add](logicheskie_operacii/index.md#em.byte.add) - "логическое" сложение
+- [em.byte.dev](logicheskie_operacii/index.md#em.byte.dev) - "логическое" вычитание
 
 ### 4. Операции над текстом
 
-- [em.arr.search](../easy.math/operacii_s_tekstom/0-77.html#em_arr_search) - производит поиск элемента массива, содержащего строку, соответствующую регулярному выражению.
-- [em.gen_uuid](../easy.math/operacii_s_tekstom/0-77.html#em_gen_uuid) - генерирует UUID-подобный идентификатор.
-- [em.str.random](../easy.math/operacii_s_tekstom/0-77.html#em_str_random) - генерирует строку случайных символов
-- [em.str.slice](../easy.math/operacii_s_tekstom/0-77.html#em_str_slice) - вырезает из строки подстроку по номерам символов.
-- [em.str.thin](../easy.math/operacii_s_tekstom/0-77.html#em_str_thin) - разрежение строки строкой-разделителем.
-- [em.str.widetrim](../easy.math/operacii_s_tekstom/0-77.html#em_str_widetrim) - удаление прилегающих пробелов, символов табуляции и переводов строк, или символов преформатирования.
-- [em.zero](../easy.math/operacii_s_tekstom/0-77.html#em_zero) - генерирует строку одинаковых символов
+- [em.arr.search](operacii_s_tekstom/index.md#em.arr.search) - производит поиск элемента массива, содержащего строку, соответствующую регулярному выражению.
+- [em.gen_uuid](operacii_s_tekstom/index.md#em.gen.uuid) - генерирует UUID-подобный идентификатор.
+- [em.str.random](operacii_s_tekstom/index.md#em.str.random) - генерирует строку случайных символов
+- [em.str.slice](operacii_s_tekstom/index.md#em.str.slice) - вырезает из строки подстроку по номерам символов.
+- [em.str.thin](operacii_s_tekstom/index.md#em.str.thin) - разрежение строки строкой-разделителем.
+- [em.str.widetrim](operacii_s_tekstom/index.md#em.str.widetrim) - удаление прилегающих пробелов, символов табуляции и переводов строк, или символов преформатирования.
+- [em.zero](operacii_s_tekstom/index.md#em.zero) - генерирует строку одинаковых символов
 
 ### 5. Операции над шестнадцатеричными числами
 
-- [em.col.inv](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_col_inv) - инвертирование цвета в формате RRGGBB, т.е. преобразование цвета к совершенно противоположному.
-- [em.col.add](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_col_add) - изменение цвета, записанного в шестнадцатеричном RGB.
-- [em.col.in_rgb](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_col_inrgb) - преобразование цвета из формата RRGGBB в формат rgb понятный QSP.
-- [em.dec.in_col](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_dec_incol) - превращает десятеричное число в шестнадцатеричное
-- [em.dec.in_hex](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_dec_inhex) - перевод из десятеричной системы в шестнадцатеричную
-- [em.hex.add](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_hex_add) - сложение двух шестнадцатеричных чисел
-- [em.hex.in_dec](../easy.math/operacii_s_shestnadcaterichnymi_chislami/0-78.html#em_hex_indec) - перевод из шестнадцатеричной системы в десятеричную
+- [em.col.inv](operacii_s_shestnadcaterichnymi_chislami/index.md#em.col.inv) - инвертирование цвета в формате RRGGBB, т.е. преобразование цвета к совершенно противоположному.
+- [em.col.add](operacii_s_shestnadcaterichnymi_chislami/index.md#em.col.add) - изменение цвета, записанного в шестнадцатеричном RGB.
+- [em.col.in_rgb](operacii_s_shestnadcaterichnymi_chislami/index.md#em.col.in_rgb) - преобразование цвета из формата RRGGBB в формат rgb понятный QSP.
+- [em.dec.in_col](operacii_s_shestnadcaterichnymi_chislami/index.md#em.dec.in_col) - превращает десятеричное число в шестнадцатеричное
+- [em.dec.in_hex](operacii_s_shestnadcaterichnymi_chislami/index.md#em.dec.in_hex) - перевод из десятеричной системы в шестнадцатеричную
+- [em.hex.add](operacii_s_shestnadcaterichnymi_chislami/index.md#em.hex.add) - сложение двух шестнадцатеричных чисел
+- [em.hex.in_dec](operacii_s_shestnadcaterichnymi_chislami/index.md#em.hex.in_dec) - перевод из шестнадцатеричной системы в десятеричную
 
 ### 6. Операции над массивами
 
-- [em.arr.print](../easy.math/operacii_s_massivami/0-79.html#em_arr_print) - вывод содержимого всех элементов массива в виде текста
-- [em.fewArrs.print](../easy.math/operacii_s_massivami/0-79.html#em_fewarrs_print) - вывод содержимого нескольких массивов.
-- [em.arr.clear](../easy.math/operacii_s_massivami/0-79.html#em_arr_clear) - удаление всех элементов массива, соответствующих указанному значению.
-- [em.arr.concatenate](../easy.math/operacii_s_massivami/0-79.html#em_arr_concatenate) - объединение двух массивов в массив кортежей.
-- [em.arr.enumerate](../easy.math/operacii_s_massivami/0-79.html#em_arr_enumerate) - на основе исходного массива генерирует массив кортежей типа `[значение, индекс]`.
-- [em.arr.few_kill](http://aleksversus.narod.ru/index/operacii_s_massivami_stranica_2/0-79#em_arr_few_kill) - удаление нескольких элементов массива одной командой.
-- [em.arr.fill](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_fill) - упрощённое заполнение массива значениями;
-- [em.arr.fill_rand](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_randFill) - заполнение элементов массива случайными числами
-- [em.arr.fill_strt](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_strtFill) - заполнение элементов массива подряд идущими числами.
-- [em.arr.sort](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_sort) - многофункциональная сортировка содержимого массива.
-- [em.arr.restand](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_restand) - перетасовка элементов массива в соответствии с таблицей перестановки.
-- [em.arr.desort](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_desort) - операция обратная сортировке.
-- [em.arr.simpl](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_simpl) - сравнение содержимого двух массивов.
-- [em.arr.find](../easy.math/operacii_s_massivami_stranica_2/0-80.html#em_arr_find) - поиск максимального или минимального значения числового массива по указанной области и в заданных пределах.
+- [em.arr.print](operacii_s_massivami/index.md#em.arr.print) - вывод содержимого всех элементов массива в виде текста
+- [em.fewArrs.print](operacii_s_massivami/index.md#em.fewarrs.print) - вывод содержимого нескольких массивов.
+- [em.arr.clear](operacii_s_massivami/index.md#em.arr.clear) - удаление всех элементов массива, соответствующих указанному значению.
+- [em.arr.concatenate](operacii_s_massivami/index.md#em.arr.concatenate) - объединение двух массивов в массив кортежей.
+- [em.arr.enumerate](operacii_s_massivami/index.md#em.arr.enumerate) - на основе исходного массива генерирует массив кортежей типа `[значение, индекс]`.
+- [em.arr.few_kill](operacii_s_massivami_stranica_2/0-79#em.arr.few_kill) - удаление нескольких элементов массива одной командой.
+- [em.arr.fill](operacii_s_massivami_stranica_2/index.md#em.arr.fill) - упрощённое заполнение массива значениями;
+- [em.arr.fill_rand](operacii_s_massivami_stranica_2/index.md#em.arr.fill_rand) - заполнение элементов массива случайными числами
+- [em.arr.fill_strt](operacii_s_massivami_stranica_2/index.md#em.arr.fill_strt) - заполнение элементов массива подряд идущими числами.
+- [em.arr.sort](operacii_s_massivami_stranica_2/index.md#em.arr.sort) - многофункциональная сортировка содержимого массива.
+- [em.arr.restand](operacii_s_massivami_stranica_2/index.md#em.arr.restand) - перетасовка элементов массива в соответствии с таблицей перестановки.
+- [em.arr.desort](operacii_s_massivami_stranica_2/index.md#em.arr.desort) - операция обратная сортировке.
+- [em.arr.simpl](operacii_s_massivami_stranica_2/index.md#em.arr.simpl) - сравнение содержимого двух массивов.
+- [em.arr.find](operacii_s_massivami_stranica_2/index.md#em.arr.find) - поиск максимального или минимального значения числового массива по указанной области и в заданных пределах.
 
 ### 7. Операции над целыми числами
 
-- [em.abs](../easy.math/operacii_s_celymi_chislami/0-81.html#em_abs) - модуль от разности. `c=|a-b|`
-- [em.digs](../easy.math/operacii_s_celymi_chislami/0-81.html#em_digs) - получение разрядности целого числа
-- [em.even](../easy.math/operacii_s_celymi_chislami/0-81.html#em_even) - округление целых чисел до указанной разрядности
-- [em.exp](../easy.math/operacii_s_celymi_chislami/0-81.html#em_exp) - возведение целого числа в степень.
-- [em.log](../easy.math/operacii_s_celymi_chislami/0-81.html#em_log) - логарифмирование по указанному основанию.
-- [em.random](../easy.math/operacii_s_celymi_chislami/0-81.html#em_random) - случайное число в указанных промежутках.
-- [em.summ](../easy.math/operacii_s_celymi_chislami/0-81.html#em_summ) - подсчёт суммы всех элементов массива.
+- [em.abs](operacii_s_celymi_chislami/index.md#em.abs) - модуль от разности. `c=|a-b|`
+- [em.digs](operacii_s_celymi_chislami/index.md#em.digs) - получение разрядности целого числа
+- [em.even](operacii_s_celymi_chislami/index.md#em.even) - округление целых чисел до указанной разрядности
+- [em.exp](operacii_s_celymi_chislami/index.md#em.exp) - возведение целого числа в степень.
+- [em.log](operacii_s_celymi_chislami/index.md#em.log) - логарифмирование по указанному основанию.
+- [em.random](operacii_s_celymi_chislami/index.md#em.random) - случайное число в указанных промежутках.
+- [em.summ](operacii_s_celymi_chislami/index.md#em.summ) - подсчёт суммы всех элементов массива.
 
 ### 8. Работа с координатной сеткой
 
-- [em.map.cell.get_coords](../easy.math/rabota_s_koordinatnoj_setkoj/0-82.html#em_map_cell_getcoords) - определяет координаты ячейки по текущему номеру ячейки.
+- [em.map.cell.get_coords](rabota_s_koordinatnoj_setkoj/index.md#em.map.cell.get_coords) - определяет координаты ячейки по текущему номеру ячейки.
 
 ### 9. Работа с HTML
 
-- [em.html.clr_pref](../easy.math/rabota_s_html/0-89.html#em_html_clr_pref) - очищает текст с HTML-разметкой от символов преформатирования.
-- [em.html.to_mnemonics](../easy.math/rabota_s_html/0-89.html#em_html_to_mnemonics) - заменяет в тексте с HTML-разметкой символы `<` и `>` на соответствующие мнемоники.
+- [em.html.clr_pref](rabota_s_html/index.md#em.html.clr_pref) - очищает текст с HTML-разметкой от символов преформатирования.
+- [em.html.to_mnemonics](rabota_s_html/index.md#em.html.to_mnemonics) - заменяет в тексте с HTML-разметкой символы `<` и `>` на соответствующие мнемоники.
 
 ### 10. Работа с кортежами
 
-- [em.tpl.get](../easy.math/rabota_s_kortezhami/0-96.html#em_tpl_get) - получает элемент кортежа по индексу.
-- [em.tpl.unzip](../easy.math/rabota_s_kortezhami/0-96.html#em_tpl_unzip) - распаковывает кортеж в массив.
+- [em.tpl.get](rabota_s_kortezhami/index.md#em.tpl.get) - получает элемент кортежа по индексу.
+- [em.tpl.unzip](rabota_s_kortezhami/index.md#em.tpl.unzip) - распаковывает кортеж в массив.
 
 ## Перспективы
 
