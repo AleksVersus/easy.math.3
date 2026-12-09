@@ -4,7 +4,7 @@ customProps:
   page-number: "0-82"
 ---
 
-### Работа с координатной сеткой
+# Работа с координатной сеткой
 
 ## em.map.cell.getCoords
 
