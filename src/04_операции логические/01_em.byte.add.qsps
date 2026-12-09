@@ -4,8 +4,8 @@ QSP-Game Функция выполняет побайтовое сложение
 !@ $r - сумма двух чисел, текстовое
 !@pp:if(em_byte_add):include
 # em.byte.add
-if $args[0]='': $args[0]=$str(args[0])
-if $args[1]='': $args[1]=$str(args[1])
+if $args[0]='': $args[0]=$str(val(args[0]))
+if $args[1]='': $args[1]=$str(val(args[1]))
 !@pp:if(em_fuse):include
 if no strcomp($args[0], '[\d\-]+'): msg 'em.byte.add: first arg is not a number ''<<$args[0]>>''.'
 if no strcomp($args[1], '[\d\-]+'): msg 'em.byte.add: second arg is not a number ''<<$args[1]>>''.'
