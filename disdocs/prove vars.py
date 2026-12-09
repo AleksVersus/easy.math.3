@@ -16,8 +16,8 @@ def get_files_list(folder:str, filters:list=None) -> list:
 	return build_files
 
 def main():
-	vars_path = os.path.abspath('..\\[source]\\00_sets\\_variables.qsps_')
-	files_fold = os.path.abspath('..\\[source]')
+	vars_path = os.path.abspath('..\\src\\00_sets\\_variables.qsps_')
+	files_fold = os.path.abspath('..\\src')
 
 	files_labels = []
 	for file in get_files_list(files_fold):
