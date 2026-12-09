@@ -3,7 +3,7 @@ sidebar-position: "-1"
 slug: /
 ---
 
-# [easy.math.qsp v. 3.3.0](https://github.com/AleksVersus/easy.math.3/releases "Скачать последнюю версию библиотеки со страницы релизов")
+# easy.math.qsp v. 3.3.0
 
 Библиотека математических функций для [Quest Soft Player](https://qsp.org)
 
