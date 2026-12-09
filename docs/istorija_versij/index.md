@@ -4,7 +4,7 @@ customProps:
   page-number: "0-83"
 ---
 
-## История версий
+# История версий
 
 История версий ветки 3.x.x совпадает с [историей ветки 2.x.x](http://aleksversus.narod.ru/index/istorija_versij/0-46) до версии 2.4.0.
 
