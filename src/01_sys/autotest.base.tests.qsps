@@ -383,20 +383,16 @@ if 0:
 			])
 		})
 
-		elseif $args[0]='em.hex.in_dec':
+		elseif $args[0]='em.dec.in_hex':
 			$result = $dyneval({
 				$result = $str([
-					@em.hex.in_dec('ff'),
-					@em.hex.in_dec('22'),
-					@em.hex.in_dec('10'),
-					@em.hex.in_dec('1'),
-					@em.hex.in_dec('a'),
-					@em.hex.in_dec('ffaa233'),
-					@em.hex.in_dec('ffaa23'),
-					@em.hex.in_dec('ffaa2'),
-					@em.hex.in_dec('ffaa233451'),
-					@em.hex.in_dec('ffaa23345'),
-					@em.hex.in_dec('ffaa2334')
+					@em.dec.in_hex(2147483647),
+					@em.dec.in_hex(214),
+					@em.dec.in_hex(255),
+					@em.dec.in_hex(-255),
+					@em.dec.in_hex(10),
+					@em.dec.in_hex(9),
+					@em.dec.in_hex(2147483648)
 				])
 			})
 
@@ -419,15 +415,20 @@ if 0:
 				])
 			})
 
-		elseif $args[0]='em.dec.in_hex':
+		elseif $args[0]='em.hex.in_dec':
 			$result = $dyneval({
 				$result = $str([
-					@em.dec.in_hex(2147483647),
-					@em.dec.in_hex(214),
-					@em.dec.in_hex(255),
-					@em.dec.in_hex(10),
-					@em.dec.in_hex(9),
-					@em.dec.in_hex(2147483648)
+					@em.hex.in_dec('ff'),
+					@em.hex.in_dec('22'),
+					@em.hex.in_dec('10'),
+					@em.hex.in_dec('1'),
+					@em.hex.in_dec('a'),
+					@em.hex.in_dec('ffaa233'),
+					@em.hex.in_dec('ffaa23'),
+					@em.hex.in_dec('ffaa2'),
+					@em.hex.in_dec('ffaa233451'),
+					@em.hex.in_dec('ffaa23345'),
+					@em.hex.in_dec('ffaa2334')
 				])
 			})
 

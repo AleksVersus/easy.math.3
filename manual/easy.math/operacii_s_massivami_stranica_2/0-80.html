@@ -43,7 +43,7 @@
 <h4 class="avs-article-h4">em.arr.fill_rand</h4>
 <p class="avs-article-p">Генерирует случайные числа и заполняет ими указанный массив. Если массив существует, новые значения затрут уже имеющиеся.</p>
 <p class="em-block-arguments">
-<code class="em-system">$args[<code class="em-number">0</code>]</code>- название массива, элементы которого необходимо сформировать (исследуемый массив), обязательный параметр
+<code class="em-system">$args[<code class="em-number">0</code>]</code>- название массива, элементы которого необходимо сформировать (исходный массив), обязательный параметр
                         <br/><code class="em-system"> args[<code class="em-number">1</code>]</code> - количество формируемых элементов, обязательный параметр
                         <br/><code class="em-system">%args[<code class="em-number">2</code>]</code> - [нижняя, верхняя] границs случайного числа (по умолчанию - [0, 1000]).
                         <br/><code class="em-system"> args[<code class="em-number">3</code>]</code> - номер элемента, с которого необходимо начать.
@@ -87,7 +87,7 @@
 <h4 class="avs-article-h4">em.arr.fill_strt</h4>
 <p class="avs-article-p">Заполняет массив порядковыми числами. Если массив существует, его значения будут перезаписаны.</p>
 <p class="em-block-arguments">
-<code class="em-system">$args[<code class="em-number">0</code>]</code>- название массива, элементы которого необходимо сформировать (исследуемый массив), обязательный параметр
+<code class="em-system">$args[<code class="em-number">0</code>]</code>- название массива, элементы которого необходимо сформировать (исходный массив), обязательный параметр
                         <br/><code class="em-system"> args[<code class="em-number">1</code>]</code> - количество формируемых элементов, обязательный параметр
                         <br/><code class="em-system">%args[<code class="em-number">2</code>]</code> - [нижняя, верхняя] границы чисел. В каких пределах вести заполнение.
                         <br/><code class="em-system"> args[<code class="em-number">3</code>]</code> - с какого элемента начинать заполнение.
@@ -145,10 +145,10 @@
 <h4 class="avs-article-h4">em.arr.sort</h4>
 <p class="avs-article-p">Программа сортирует значения массива (используется метод сортировки "пузырьком"). Результатом работы программы могут быть три разных массива. Направление сортировки: от нулевого элемента к последнему.</p>
 <p class="em-block-arguments">
-<code class="em-system">$args[<code class="em-number">0</code>]</code> - название массива, элементы которого необходимо отсортировать (исследуемый массив), обязательный параметр
+<code class="em-system">$args[<code class="em-number">0</code>]</code> - название массива, элементы которого необходимо отсортировать (исходный массив), обязательный параметр
                         <br/><code class="em-system">#args[<code class="em-number">1</code>]</code> - порядок сортировки: <code class="em-number">0</code> (по умолчанию) - от меньшего к большему, <code class="em-number">1</code> - от большего к меньшему.
-                        <br/><code class="em-system">$args[<code class="em-number">2</code>]</code> - имя массива, в который будут помещены исходные номера элементов исследуемого массива в порядке сортировки. Например, если при сортировке местами поменялись первый и второй элемент, первый элемент указанного массива получит номер 2, а второй - 1.
-                        <br/><code class="em-system">$args[<code class="em-number">3</code>]</code> - название массива результатов, т.е. массива, в который будут переданы результаты сортировки. Если не указано, массивом результатов становится исследуемый.
+                        <br/><code class="em-system">$args[<code class="em-number">2</code>]</code> - имя массива, в который будут помещены исходные номера элементов исходного массива в порядке сортировки. Например, если при сортировке местами поменялись первый и второй элемент, первый элемент указанного массива получит номер 2, а второй - 1.
+                        <br/><code class="em-system">$args[<code class="em-number">3</code>]</code> - название массива результатов, т.е. массива, в который будут переданы результаты сортировки. Если не указано, массивом результатов становится исходный.
                     </p>
 <h5 class="avs-article-h5">Результат работы функции:</h5>
 <h6 class="avs-article-h6">Простая сортировка. Результат записывается в исходный массив.</h6>
@@ -166,8 +166,8 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив до сортировки</td>
-<td class="Monokai-Table__Cell">Исследуемый массив после сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив до сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив после сортировки</td>
 <td class="Monokai-Table__Cell">Изменение в позициях элементов массива</td>
 <td class="Monokai-Table__Cell">Массив результатов</td>
 </tr>
@@ -218,8 +218,8 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив до сортировки</td>
-<td class="Monokai-Table__Cell">Исследуемый массив после сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив до сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив после сортировки</td>
 <td class="Monokai-Table__Cell">Изменение в позициях элементов массива</td>
 <td class="Monokai-Table__Cell">Массив результатов</td>
 </tr>
@@ -279,8 +279,8 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив до сортировки</td>
-<td class="Monokai-Table__Cell">Исследуемый массив после сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив до сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив после сортировки</td>
 <td class="Monokai-Table__Cell">Изменение в позициях элементов массива</td>
 <td class="Monokai-Table__Cell">Массив результатов</td>
 </tr>
@@ -345,8 +345,8 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив до сортировки</td>
-<td class="Monokai-Table__Cell">Исследуемый массив после сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив до сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив после сортировки</td>
 <td class="Monokai-Table__Cell">Изменение в позициях элементов массива</td>
 <td class="Monokai-Table__Cell">Массив результатов</td>
 </tr>
@@ -394,7 +394,7 @@
 <h4 class="avs-article-h4">em.arr.restand</h4>
 <p class="avs-article-p">Процедура перетасовывает элементы массива согласно сведениям в массиве фиксации.</p>
 <p class="em-block-arguments">
-<code class="em-system">$args[<code class="em-number">0</code>]</code>- массив, данные в котором необходимо перетасовать (исследуемый)
+<code class="em-system">$args[<code class="em-number">0</code>]</code>- массив, данные в котором необходимо перетасовать (исходный)
                         <br/><code class="em-system">$args[<code class="em-number">1</code>]</code> - массив фиксации, где находится список, согласно которому тасуются элементы
                         <br/><code class="em-system">$args[<code class="em-number">2</code>]</code> - массив результатов - сюда помещается итог перетасовки, если не указан результат помещается в исходный массив.
                     </p>
@@ -417,7 +417,7 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив до сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив до сортировки</td>
 <td class="Monokai-Table__Cell">Опорный массив до сортировки</td>
 <td class="Monokai-Table__Cell">Опорный массив после сортировки</td>
 <td class="Monokai-Table__Cell">Массив фиксации позиций</td>
@@ -488,7 +488,7 @@
 <h4 class="avs-article-h4">em.arr.desort</h4>
 <p class="avs-article-p">Процедура, восстанавливающая состояние массива до сортировки по значениям в массиве фиксации.</p>
 <p class="em-block-arguments">
-<code class="em-system">$args[<code class="em-number">0</code>]</code>- массив, данные в котором необходимо восстановить (исследуемый)
+<code class="em-system">$args[<code class="em-number">0</code>]</code>- массив, данные в котором необходимо восстановить (исходный)
                         <br/><code class="em-system">$args[<code class="em-number">1</code>]</code> - массив фиксации, где находится список, согласно которому тасуются элементы
                         <br/><code class="em-system">$args[<code class="em-number">2</code>]</code> - массив результатов - сюда помещается итог перетасовки, если не указан результат помещается в исходный массив.
                     </p>
@@ -511,8 +511,8 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив до сортировки</td>
-<td class="Monokai-Table__Cell">Исследуемый массив после сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив до сортировки</td>
+<td class="Monokai-Table__Cell">исходный массив после сортировки</td>
 <td class="Monokai-Table__Cell">Массив фиксации позиций</td>
 <td class="Monokai-Table__Cell">Массив результатов</td>
 </tr>
@@ -571,13 +571,13 @@
 <p class="avs-article-p">Процедура сравнения содержимого двух массивов.</p>
 <div class="em-block-arguments">
 <p class="">
-<code class="em-system">$args[<code class="em-number">0</code>]</code>- первый массив (исследуемый).
-                            <br/><code class="em-system">$args[<code class="em-number">1</code>]</code> - второй массив (исследуемый).
+<code class="em-system">$args[<code class="em-number">0</code>]</code>- первый массив (исходный).
+                            <br/><code class="em-system">$args[<code class="em-number">1</code>]</code> - второй массив (исходный).
                             <br/><code class="em-system">$args[<code class="em-number">2</code>]</code> - управляющая конструкция:
                         </p>
 <ul>
 <li>Если указано пустое значение - массивы сравниваются на предмет полной идентичности.</li>
-<li>Если указано <code class="em-string">[simp]</code> - массивы сортируются по одинаковым правилам и вновь сравниваются. Такое сравнение называется сравнением на подобие, т.е. в обоих массивах присутствуют одинаковые элементы, но расположенные в разном порядке. Сортировка производится во временные массивы и на исследуемые массивы не влияет.</li>
+<li>Если указано <code class="em-string">[simp]</code> - массивы сортируются по одинаковым правилам и вновь сравниваются. Такое сравнение называется сравнением на подобие, т.е. в обоих массивах присутствуют одинаковые элементы, но расположенные в разном порядке. Сортировка производится во временные массивы и на исходные массивы не влияет.</li>
 <li>Если указано <code class="em-string">[conc]</code> массивы сравниваются на совпадение хотя бы одного элемента.</li>
 <li>Если при сравнении необходимо исключить пустые ячейки, необходимо добавить управляющее слово <code class="em-string">[se]</code> или <code class="em-string">[space exclude]</code> к управляющей конструкции.</li>
 </ul>
@@ -621,7 +621,7 @@
 <p class="avs-article-p"></p>
 <table class="Monokai-Table">
 <tr>
-<td class="Monokai-Table__Cell">Исследуемый массив</td>
+<td class="Monokai-Table__Cell">исходный массив</td>
 <td class="Monokai-Table__Cell">Полностью идентичный массив</td>
 <td class="Monokai-Table__Cell">Массив с тем же набором элементов, но отсортированный</td>
 <td class="Monokai-Table__Cell">результат абсолютного сравнения mass1 и mass2</td>

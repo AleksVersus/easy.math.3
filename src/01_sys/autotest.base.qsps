@@ -262,11 +262,11 @@ alias %em_autotest_base_temp_array_ = $args[1]
 		]
 	end
 
-	!@ em.hex.in_dec
-	if instr($comms_, "'em.hex.in_dec'") or $comms_ = '[]':
+	!@ em.dec.in_hex
+	if instr($comms_, "'em.dec.in_hex'") or $comms_ = '[]':
 		%em_autotest_base_temp_array_[] = [
-			name: 'em.hex.in_dec',
-			expected: "[255, 34, 16, 1, 10, 268083763, 16755235, 1047202, -1440533423, -90033339, -5627084]"
+			name: 'em.dec.in_hex',
+			expected: "['7fffffff', 'd6', 'ff', '-ff', 'a', '9', '7fffffff']"
 		]
 	end
 
@@ -278,11 +278,11 @@ alias %em_autotest_base_temp_array_ = $args[1]
 		]
 	end
 
-	!@ em.dec.in_hex
-	if instr($comms_, "'em.dec.in_hex'") or $comms_ = '[]':
+	!@ em.hex.in_dec
+	if instr($comms_, "'em.hex.in_dec'") or $comms_ = '[]':
 		%em_autotest_base_temp_array_[] = [
-			name: 'em.dec.in_hex',
-			expected: "['7fffffff', 'd6', 'ff', 'a', '9', '7fffffff']"
+			name: 'em.hex.in_dec',
+			expected: "[255, 34, 16, 1, 10, 268083763, 16755235, 1047202, -1440533423, -90033339, -5627084]"
 		]
 	end
 
