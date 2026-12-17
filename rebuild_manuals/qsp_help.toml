@@ -7,23 +7,23 @@ level = "INFO"
 download_log = ".build/logs/build.log"
 
 [markdown_source]
-source_dir = ".."
-content_dir = "docs"
-pages_manifest = "pages.json"
-toc_manifest = "toc.json"
-start_page = "main"
+source_dir = ".." # папка уровнем выше /easy.math.3/ (отнносительно toml)
+    content_dir = "docs" # папка относительно source_dir
+    start_page = "main" # название стартового md-файла в docs
+pages_manifest = "pages.json" # (отнносительно toml)
+toc_manifest = "toc.json" # (отнносительно toml)
 page_encoding = "utf-8"
 
 # SPA: выход и ресурсы стилей
 [markdown_spa]
 out = "../build_spa"
-res = "../../narod.ru/aleksversus.narod.ru/css/manuals-styles/spa"
+res = "../../../../../../projects/github/narod.ru/aleksversus.narod.ru/css/manuals-styles/spa"
 styles = []
 
 # Сайт: выход, шаблон, стили, ссылки
 [markdown_site]
-out = "../../narod.ru/aleksversus.narod.ru/pages/qsp/Easy Libraries/easy.math.3"
-template = "../../narod.ru/aleksversus.narod.ru/template/manuals_templates/easy_lib.html"
+out = "../../../../../../projects/github/narod.ru/aleksversus.narod.ru/pages/qsp/Easy Libraries/easy.math.3"
+template = "../../../../../../projects/github/narod.ru/aleksversus.narod.ru/template/manuals_templates/easy_lib.html"
 start_page = "main"
 start_page_path = "0-73.manual.html"
 page_path_template = "{slug}/{page_number}.html"
@@ -46,5 +46,5 @@ code_block_class = "Monokai-Code"
 styles = ["_res/css/window.css"]
 
 [[markdown_site.assets]]
-source = "../../narod.ru/aleksversus.narod.ru/css/offline/window.css"
+source = "../../../../../../projects/github/narod.ru/aleksversus.narod.ru/css/offline/window.css"
 target = "_res/css/window.css"

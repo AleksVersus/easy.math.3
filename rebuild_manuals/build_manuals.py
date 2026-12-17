@@ -12,7 +12,9 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-TOOLS_DIR = Path(__file__).resolve().parent.parent.parent / "qsp_wiki_to_help"
+TOOLS_DIR = (Path(__file__).resolve().parent.parent.parent.parent.parent.parent.parent
+    / "projects" / "github" / "qsp_wiki_to_help")
+print(TOOLS_DIR)
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
