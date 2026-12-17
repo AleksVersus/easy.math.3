@@ -110,6 +110,7 @@ new_mass[7]=293
 
 **_Результат работы функции:_**
 
+<div class="Monokai-Code">
 <table class="Monokai-Command-Table">
 <tbody><tr>
 <td><span class="Monokai-UnFunc">@@em.arr.fill_rand</span> <span class="Monokai-String">'mass1'</span>,<span class="Monokai-Numeric">8</span></td>
@@ -190,6 +191,7 @@ mass3[7]=84
 <td class="Monokai-Table__Cell">1</td>
 </tr>
 </tbody></table>
+</div>
 
 Сравнение текстовых значений или кортежей происходит аналогично.
 
@@ -578,6 +580,7 @@ $b[]='7'
 @em.fewArrs.print(['$a','$b'])=
 ```
 
+<div class="Monokai-Code">
 <table class="Monokai-String" style="color: #8dd6a5; border: 1px solid; border-spacing: 0.3em">
 <tbody><tr>
 <td style="border: 1px solid; border-spacing: 0.3em">#</td>
@@ -625,6 +628,7 @@ $b[]='7'
 <td style="border: 1px solid; border-spacing: 0.3em">7</td>
 </tr>
 </tbody></table>
+</div>
 
 **_Вывод двух массивов, только значения:_**
 

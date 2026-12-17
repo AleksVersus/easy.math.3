@@ -1,0 +1,46 @@
+{
+  "include": [
+    "**/*.md"
+  ],
+  "pages": {
+    "main.md": {
+      "slug": "main"
+    },
+    "istorija_versij/index.md": {
+      "slug": "istorija_versij"
+    },
+    "logicheskie_operacii/index.md": {
+      "slug": "logicheskie_operacii"
+    },
+    "operacii_s_celymi_chislami/index.md": {
+      "slug": "operacii_s_celymi_chislami"
+    },
+    "operacii_s_drobnymi_chislami/index.md": {
+      "slug": "operacii_s_drobnymi_chislami"
+    },
+    "operacii_s_massivami/index.md": {
+      "slug": "operacii_s_massivami"
+    },
+    "operacii_s_massivami_stranica_2/index.md": {
+      "slug": "operacii_s_massivami_stranica_2"
+    },
+    "operacii_s_shestnadcaterichnymi_chislami/index.md": {
+      "slug": "operacii_s_shestnadcaterichnymi_chislami"
+    },
+    "operacii_s_tekstom/index.md": {
+      "slug": "operacii_s_tekstom"
+    },
+    "rabota_s_html/index.md": {
+      "slug": "rabota_s_html"
+    },
+    "rabota_s_koordinatnoj_setkoj/index.md": {
+      "slug": "rabota_s_koordinatnoj_setkoj"
+    },
+    "rabota_s_kortezhami/index.md": {
+      "slug": "rabota_s_kortezhami"
+    },
+    "vspomogatelnye_funkcii/index.md": {
+      "slug": "vspomogatelnye_funkcii"
+    }
+  }
+}

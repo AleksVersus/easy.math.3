@@ -1,0 +1,1117 @@
+@charset "UTF-8";
+@media screen {
+  siteexport__customActions li button {
+    float: right;
+  }
+  div.dokuwiki th.page {
+    color: #666;
+    font-size: 80%;
+  }
+  html {
+    overflow-x: auto;
+    /* overflow-y: scroll; */
+  }
+  html, body {
+    color: #333;
+    background: #fbfaf9 url(/lib/tpl/qspdokuwiki/images/page-gradient.png) top left repeat-x;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font: normal 87.5%/1.4 Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  caption, figcaption, summary, legend {
+    padding: 0;
+    margin: 0 0 0.35em;
+    line-height: 1.2;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+    padding: 0;
+    line-height: 1.2;
+    clear: left;
+  }
+  [dir=rtl] h1, [dir=rtl] h2, [dir=rtl] h3, [dir=rtl] h4, [dir=rtl] h5, [dir=rtl] h6 {
+    clear: right;
+  }
+  h1 {
+    font-size: 2em;
+    margin: 0 0 0.444em;
+  }
+  h2 {
+    font-size: 1.5em;
+    margin: 0 0 0.666em;
+  }
+  h3 {
+    font-size: 1.125em;
+    margin: 0 0 0.888em;
+  }
+  h4 {
+    font-size: 1em;
+    margin: 0 0 1em;
+  }
+  h5 {
+    font-size: 0.875em;
+    margin: 0 0 1.1428em;
+  }
+  h6 {
+    font-size: 0.75em;
+    margin: 0 0 1.333em;
+  }
+  p, ul, ol, dl, pre, table, hr, blockquote, figure, details, fieldset, address {
+    margin: 0 0 1.4em 0;
+    padding: 0;
+  }
+  div {
+    margin: 0;
+    padding: 0;
+  }
+  ul, ol {
+    padding: 0 0 0 1.5em;
+  }
+  [dir=rtl] ul, [dir=rtl] ol {
+    padding: 0 1.5em 0 0;
+  }
+  li, dd {
+    padding: 0;
+    margin: 0 0 0 1.5em;
+  }
+  [dir=rtl] li, [dir=rtl] dd {
+    margin: 0 1.5em 0 0;
+  }
+  dt {
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+  }
+  li ul, li ol, li dl, dl ul, dl ol, dl dl {
+    margin-bottom: 0;
+    padding: 0;
+  }
+  li li {
+    font-size: 100%;
+  }
+  ul {
+    list-style: square outside;
+  }
+  ol {
+    list-style: decimal outside;
+  }
+  ol ol {
+    list-style-type: lower-alpha;
+  }
+  ol ol ol {
+    list-style-type: upper-roman;
+  }
+  ol ol ol ol {
+    list-style-type: upper-alpha;
+  }
+  ol ol ol ol ol {
+    list-style-type: lower-roman;
+  }
+  table {
+    border-collapse: collapse;
+    empty-cells: show;
+    border-spacing: 0;
+    border: 1px solid #ccc;
+  }
+  caption {
+    caption-side: top;
+    text-align: left;
+  }
+  [dir=rtl] caption {
+    text-align: right;
+  }
+  th, td {
+    padding: 0.3em 0.5em;
+    margin: 0;
+    vertical-align: top;
+    border: 1px solid #ccc;
+  }
+  th {
+    font-weight: bold;
+    background-color: #eee;
+    text-align: left;
+  }
+  [dir=rtl] th {
+    text-align: right;
+  }
+  a {
+    outline: none;
+  }
+  a:link, a:visited {
+    text-decoration: none;
+    color: #2b73b7;
+  }
+  a:link:hover, a:visited:hover, a:link:focus, a:visited:focus, a:link:active, a:visited:active {
+    text-decoration: underline;
+  }
+  img {
+    border-width: 0;
+    vertical-align: middle;
+    color: #666;
+    background-color: transparent;
+    font-style: italic;
+    height: auto;
+  }
+  img, object, embed, iframe, video, audio {
+    max-width: 100%;
+  }
+  button img {
+    max-width: none;
+  }
+  hr {
+    border-top: solid #ccc;
+    border-bottom: solid #fff;
+    border-width: 1px 0;
+    height: 0;
+    text-align: center;
+    clear: both;
+  }
+  acronym, abbr {
+    cursor: help;
+    border-bottom: 1px dotted;
+    font-style: normal;
+  }
+  em acronym, em abbr {
+    font-style: italic;
+  }
+  mark {
+    background-color: #ff9;
+    color: inherit;
+  }
+  pre, code, samp, kbd {
+    font-family: Consolas, "Andale Mono WT", "Andale Mono", "Bitstream Vera Sans Mono", "Nimbus Mono L", Monaco, "Courier New", monospace;
+    font-size: 1em;
+    direction: ltr;
+    text-align: left;
+  }
+  pre {
+    overflow: auto;
+    word-wrap: normal;
+    border: 1px solid #ccc;
+    padding: 0.7em 1em;
+    border-radius: 2px;
+  }
+  #content pre:has(code) {
+    color: #f8f8f2;
+    background-color: #272822;
+  }
+  blockquote {
+    padding: 0 0.5em;
+    border: solid #ccc;
+    border-width: 0 0 0 0.25em;
+  }
+  [dir=rtl] blockquote {
+    border-width: 0 0.25em 0 0;
+  }
+  q:before, q:after {
+    content: "";
+  }
+  sub, sup {
+    font-size: 0.8em;
+    line-height: 1;
+  }
+  sub {
+    vertical-align: sub;
+  }
+  sup {
+    vertical-align: super;
+  }
+  small {
+    font-size: 0.8em;
+  }
+  form {
+    display: inline;
+    margin: 0;
+    padding: 0;
+  }
+  fieldset {
+    padding: 0.7em 1em 0;
+    padding: 0.7rem 1rem;
+    border: 1px solid #999;
+  }
+  fieldset > :last-child {
+    margin-bottom: 0;
+  }
+  legend {
+    margin: 0;
+    padding: 0 0.1em;
+  }
+  label {
+    vertical-align: middle;
+    cursor: pointer;
+  }
+  input, textarea, button, select, optgroup, option, keygen, output, meter, progress {
+    font: inherit;
+    font-weight: normal;
+    color: #333;
+    background-color: #fff;
+    line-height: normal;
+    margin: 0;
+    vertical-align: middle;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  select {
+    max-width: 100%;
+  }
+  optgroup {
+    font-style: italic;
+    font-weight: bold;
+  }
+  option {
+    font-style: normal;
+    font-weight: normal;
+  }
+  input, textarea, select, keygen {
+    border: 1px solid #ccc;
+    box-shadow: inset 0 0 1px #eee;
+    border-radius: 2px;
+  }
+  input:active, input:focus, textarea:active, textarea:focus, select:active, select:focus, keygen:active, keygen:focus {
+    border-color: #999;
+  }
+  input[type=radio], input[type=checkbox], input[type=image] {
+    padding: 0;
+    border-style: none;
+    box-shadow: none;
+  }
+  input[type=submit], input[type=button], input[type=reset], button {
+    color: #333;
+    background-color: #eee;
+    background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxIDEiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgo8bGluZWFyR3JhZGllbnQgaWQ9Imc4MjQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CjxzdG9wIHN0b3AtY29sb3I9IiNGRkZGRkYiIG9mZnNldD0iMCIvPjxzdG9wIHN0b3AtY29sb3I9IiNGNEY0RjQiIG9mZnNldD0iMC4zIi8+PHN0b3Agc3RvcC1jb2xvcj0iI0VFRUVFRSIgb2Zmc2V0PSIwLjk5Ii8+PHN0b3Agc3RvcC1jb2xvcj0iI0NDQ0NDQyIgb2Zmc2V0PSIuOTkiLz4KPC9saW5lYXJHcmFkaWVudD4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNnODI0KSIgLz4KPC9zdmc+);
+    background: -moz-linear-gradient("top,#fff 0,#f4f4f4 30%,#eee 99%,#ccc 99%");
+    background: -webkit-linear-gradient("top,#fff 0,#f4f4f4 30%,#eee 99%,#ccc 99%");
+    background: -o-linear-gradient("top,#fff 0,#f4f4f4 30%,#eee 99%,#ccc 99%");
+    background: -ms-linear-gradient("top,#fff 0,#f4f4f4 30%,#eee 99%,#ccc 99%");
+    background: linear-gradient("top,#fff 0,#f4f4f4 30%,#eee 99%,#ccc 99%");
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    padding: 0.1em 0.5em;
+    cursor: pointer;
+  }
+  input[type=submit]:hover, input[type=submit]:active, input[type=submit]:focus, input[type=button]:hover, input[type=button]:active, input[type=button]:hover, input[type=reset]:hover, input[type=reset]:active, input[type=reset]:hover, button:hover, button:active, button:focus {
+    border-color: #999;
+    background-color: #ddd;
+    background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxIDEiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgo8bGluZWFyR3JhZGllbnQgaWQ9Imc2NzAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CjxzdG9wIHN0b3AtY29sb3I9IiNGRkZGRkYiIG9mZnNldD0iMCIvPjxzdG9wIHN0b3AtY29sb3I9IiNGNEY0RjQiIG9mZnNldD0iMC4zIi8+PHN0b3Agc3RvcC1jb2xvcj0iI0RERERERCIgb2Zmc2V0PSIwLjk5Ii8+PHN0b3Agc3RvcC1jb2xvcj0iI0JCQkJCQiIgb2Zmc2V0PSIuOTkiLz4KPC9saW5lYXJHcmFkaWVudD4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNnNjcwKSIgLz4KPC9zdmc+);
+    background: -moz-linear-gradient("top,#fff 0,#f4f4f4 30%,#ddd 99%,#bbb 99%");
+    background: -webkit-linear-gradient("top,#fff 0,#f4f4f4 30%,#ddd 99%,#bbb 99%");
+    background: -o-linear-gradient("top,#fff 0,#f4f4f4 30%,#ddd 99%,#bbb 99%");
+    background: -ms-linear-gradient("top,#fff 0,#f4f4f4 30%,#ddd 99%,#bbb 99%");
+    background: linear-gradient("top,#fff 0,#f4f4f4 30%,#ddd 99%,#bbb 99%");
+  }
+  input::-moz-focus-inner, button::-moz-focus-inner {
+    border: 0;
+    padding: 0;
+  }
+  input[disabled], button[disabled], select[disabled], textarea[disabled], input[readonly], button[readonly], select[readonly], textarea[readonly] {
+    cursor: auto;
+    opacity: 0.5;
+    background-color: #eee;
+  }
+  .dokuwiki a.wikilink2 {
+    text-decoration: none;
+  }
+  .dokuwiki a.wikilink2:link, .dokuwiki a.wikilink2:visited {
+    border-bottom: 1px dashed;
+  }
+  .dokuwiki a.wikilink2:hover, .dokuwiki a.wikilink2:active, .dokuwiki a.wikilink2:focus {
+    border-bottom-width: 0;
+  }
+  .dokuwiki a.urlextern {
+    background-repeat: no-repeat;
+    background-position: 0 center;
+    padding: 0 0 0 18px;
+  }
+  .dokuwiki a.urlextern {
+    background-image: url(/lib/tpl/qspdokuwiki/../../images/external-link.png);
+  }
+  [dir=rtl] .dokuwiki a.urlextern {
+    background-position: right center;
+    padding: 0 18px 0 0;
+    display: inline-block;
+  }
+  .dokuwiki div.footnotes {
+    border-top: 1px solid #ccc;
+    padding: 0.5em 0 0 0;
+    margin: 1em 0 0 0;
+    clear: both;
+  }
+  .dokuwiki div.footnotes div.fn sup a.fn_bot {
+    font-weight: bold;
+  }
+  .dokuwiki form {
+    border: none;
+    display: inline;
+  }
+  .dokuwiki label span {
+    vertical-align: middle;
+  }
+  .dokuwiki fieldset {
+    width: 400px;
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 0.5em;
+    margin: auto;
+  }
+  body {
+    margin: 0 auto;
+  }
+  .dokuwiki div.page {
+    background: #fff;
+    color: inherit;
+    border: 1px solid #eee;
+    box-shadow: 0 0 0.5em #999;
+    border-radius: 2px;
+    padding: 1.556em 2em 2em;
+    margin-bottom: 0.5em;
+    overflow: hidden;
+    word-wrap: break-word;
+  }
+  .dokuwiki div.page {
+    height: 190px;
+    min-height: 190px;
+    height: auto;
+  }
+  .dokuwiki a.wikilink1 {
+    color: #080;
+  }
+  .dokuwiki a.wikilink2 {
+    color: #d30;
+  }
+  .dokuwiki img.media {
+    margin: 0.2em 0;
+  }
+  .dokuwiki div.table {
+    overflow-x: auto;
+    margin-bottom: 1.4em;
+  }
+  .dokuwiki div.table table {
+    margin-bottom: 0;
+  }
+  .dokuwiki table.inline {
+    min-width: 50%;
+  }
+  .dokuwiki table.inline tr:hover td {
+    background-color: #eee;
+  }
+  .dokuwiki table.inline tr:hover th {
+    background-color: #ccc;
+  }
+  .dokuwiki em.u code {
+    text-decoration: underline;
+  }
+  body {
+    font-size: 10pt;
+  }
+}
+.group {
+  display: inline-block;
+  padding: 10px;
+}
+
+.group {
+  display: block;
+}
+
+.group:before, .group:after {
+  content: "";
+  display: table;
+}
+
+.group:after {
+  clear: both;
+}
+
+div.no {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+.leftalign {
+  text-align: left;
+}
+
+em.u {
+  font-style: normal;
+  text-decoration: underline;
+}
+
+em em.u {
+  font-style: italic;
+}
+
+@media only screen and (max-width: 800px) {
+  .dokuwiki div.page {
+    padding: 1em;
+  }
+}
+@media only screen and (max-width: 480px) {
+  body {
+    font-size: 100%;
+  }
+  .dokuwiki div.page {
+    padding: 0.5em;
+  }
+  .dokuwiki fieldset, .dokuwiki textarea, .dokuwiki select {
+    width: auto !important;
+    max-width: 100% !important;
+  }
+}
+@media print {
+  body {
+    font: normal 87.5%/1.3 Garamond, Baskerville, "Hoefler Text", "Nimbus Roman No9 L", serif;
+    background-color: #fff;
+    color: #000;
+  }
+  audio, video {
+    display: none;
+  }
+  h1, h2, h3, h4, h5, caption, legend {
+    clear: both;
+  }
+  ul {
+    list-style: disc outside;
+  }
+  ol {
+    list-style: decimal outside;
+  }
+  ol ol {
+    list-style-type: lower-alpha;
+  }
+  ol ol ol {
+    list-style-type: upper-roman;
+  }
+  ol ol ol ol {
+    list-style-type: upper-alpha;
+  }
+  ol ol ol ol ol {
+    list-style-type: lower-roman;
+  }
+  a:link, a:visited {
+    text-decoration: none;
+    border-bottom: 1pt dotted;
+    color: #333;
+    background-color: inherit;
+  }
+  a.urlextern:after {
+    content: " [" attr(href) "]";
+    font-size: 90%;
+  }
+  pre {
+    font-family: monospace;
+  }
+  mark {
+    font-weight: bold;
+  }
+  img {
+    border-width: 0;
+    vertical-align: middle;
+  }
+  img.media {
+    margin: 0.2em 0;
+    width: 800px;
+  }
+  blockquote {
+    padding: 0 10pt;
+    margin: 0;
+    border: solid #ccc;
+    border-width: 0 0 0 2pt;
+  }
+  [dir=rtl] blockquote {
+    border-width: 0 2pt 0 0;
+  }
+  table {
+    border-collapse: collapse;
+    empty-cells: show;
+    border-spacing: 0;
+    border: 1pt solid #ccc;
+  }
+  th, td {
+    padding: 3pt 5pt;
+    margin: 0;
+    vertical-align: top;
+    border: 1pt solid #666;
+  }
+  th {
+    font-weight: bold;
+    text-align: left;
+  }
+  [dir=rtl] th {
+    text-align: right;
+  }
+  .dokuwiki div.footnotes {
+    clear: both;
+    border-top: 1pt dotted #999;
+    margin-top: 10pt;
+  }
+}
+/* Раскладка одностраничника (SPA). Подключается ПОСЛЕ default.css:
+   сами стили контента (карточка .page, таблицы table.inline, списки, code/pre)
+   даёт DokuWiki из default.css — для этого <body> размечен классом "dokuwiki".
+   Здесь только каркас: две панели (desktop), вкладки «содержание/указатель»,
+   сворачивание левой панели, мобильный оверлей и сворачиваемые пункты TOC. */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body.dokuwiki {
+  background: #14142a;
+  color: #d5b66d;
+  font-family: verdana, arial, helvetica, sans-serif;
+  font-size: 14px;
+}
+
+/* Контейнер во весь экран; панели прокручиваются независимо. */
+.spa-layout {
+  display: flex;
+  align-items: stretch;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  padding: 1vh 1em;
+  font-family: Arial, serif;
+  color: #000000;
+  background-color: #fff694;
+  border-radius: 0.5em;
+  border: 2px solid #666666;
+}
+
+.spa-layout > a:link {
+  color: #910a0a;
+}
+.spa-layout > a:visited {
+  color: #720095;
+}
+.spa-layout > a:hover {
+  color: #004080;
+}
+.spa-layout > a:active {
+  color: #430300;
+}
+
+/* ---------------------------- левая панель ---------------------------- */
+.spa-sidebar {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 30%; /* узкая левая ~30% ширины */
+  min-width: 240px;
+  max-width: 420px;
+  background: #1b1d24;
+  border-right: 1px solid #2a2a3a;
+  overflow: hidden;
+}
+
+.spa-sidebar-head {
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+  padding: 6px;
+  flex: 0 0 auto;
+  background: #2a2a3a;
+  border-bottom: 1px solid #3a3a4a;
+  box-sizing: border-box;
+}
+
+/* кнопки-вкладки «Содержание» / «Указатель» */
+.spa-tab {
+  flex: 1 1 auto;
+  cursor: pointer;
+  padding: 6px 8px;
+  font: inherit;
+  white-space: nowrap;
+  color: #d5b66d;
+  background: #1b1d24;
+  border: 1px solid #3a3a4a;
+  border-radius: 4px;
+}
+
+.spa-tab:hover {
+  background: #2a2a3a;
+}
+
+.spa-tab.active {
+  color: #fff;
+  background: #2f6db0;
+  border-color: #2f6db0;
+}
+
+/* кнопки сворачивания (desktop) и закрытия (мобильный оверлей) */
+.spa-toggle,
+.spa-close {
+  flex: 0 0 auto;
+  width: 30px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1;
+  color: #d5b66d;
+  background: #1b1d24;
+  border: 1px solid #3a3a4a;
+  border-radius: 4px;
+}
+
+.spa-close {
+  display: none; /* показываем только на мобильных */
+}
+
+/* тело панели: скроллится независимо от контента */
+.spa-sidebar-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 6px 8px 24px;
+}
+
+.spa-sidebar-body,
+.spa-sidebar #toc,
+.spa-sidebar #index,
+.spa-sidebar .avs-navigation-menu {
+  color: #d5b66d;
+}
+
+.spa-sidebar #toc a:link,
+.spa-sidebar #toc a:visited,
+.spa-sidebar #index a:link,
+.spa-sidebar #index a:visited,
+.spa-sidebar .avs-navigation-menu a:link,
+.spa-sidebar .avs-navigation-menu a:visited {
+  color: #d5b66d;
+}
+
+.spa-sidebar #toc a:hover,
+.spa-sidebar #toc a:active,
+.spa-sidebar #index a:hover,
+.spa-sidebar #index a:active,
+.spa-sidebar .avs-navigation-menu a:hover,
+.spa-sidebar .avs-navigation-menu a:active {
+  color: #52a0e0;
+}
+
+/* активна одна вкладка за раз */
+.spa-panel {
+  display: none;
+}
+
+.spa-panel.active {
+  display: block;
+}
+
+/* карточка DokuWiki внутри узкой панели не нужна — снимаем рамку/фон/отступы */
+.spa-sidebar div.page {
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* ------------------- сворачиваемые пункты содержания ------------------- */
+/* Компактные отступы TOC: DokuWiki даёт «двойной» сдвиг вправо
+   (ul{padding-left:1.5em} + li{margin-left:1.5em}). В панели снимаем его,
+   оставляя по 1em на уровень вложенности. */
+.spa-sidebar #toc ul,
+.spa-sidebar #toc ol {
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.spa-sidebar #toc li {
+  margin-left: 0;
+}
+
+.spa-sidebar #toc ul ul {
+  padding-left: 1em; /* отступ одного уровня вложенности */
+}
+
+/* Отказ от нативных маркеров DokuWiki (квадратик): у узлов с потомками роль
+   маркера играет каретка, у листовых — точка «•». */
+.spa-sidebar #toc ul {
+  list-style: none;
+}
+
+/* Строка пункта: единый левый «желоб» под маркер + цельная подсветка. */
+.spa-sidebar #toc li > .li {
+  position: relative;
+  padding: 2px 4px 2px 1.5em; /* слева — место под маркер */
+  border-radius: 4px;
+}
+
+/* Каретка и точка сидят в желобе ОДИНАКОВОЙ ширины (1.5em — влезает и крупный
+   глиф каретки) и центрированы в нём → одинаковое расстояние до текста. */
+.spa-sidebar #toc .spa-caret,
+.spa-sidebar #toc li:not(.has-children) > .li::before {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.5em;
+  line-height: 1;
+  text-align: center;
+  color: #d5b66d;
+}
+
+.spa-sidebar #toc .spa-caret {
+  cursor: pointer;
+  user-select: none;
+}
+
+.spa-sidebar #toc .spa-caret::before {
+  content: "▾"; /* ▾ — раскрыто */
+  font-size: 1.4em; /* крупный глиф внутри желоба фикс. ширины */
+}
+
+.spa-sidebar #toc li.collapsed .spa-caret::before {
+  content: "▸"; /* ▸ — свёрнуто */
+}
+
+.spa-sidebar #toc li:not(.has-children) > .li::before {
+  content: "•"; /* • — bullet для листовых пунктов */
+}
+
+/* Подсветка строки целиком при наведении: полупрозрачный скруглённый прямоугольник. */
+.spa-sidebar #toc li > .li:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* Вложенный список скрыт, пока узел свёрнут. */
+.spa-sidebar li.has-children.collapsed > ul {
+  display: none;
+}
+
+/* ---------------------- свёрнутая левая панель ---------------------- */
+.spa-sidebar.collapsed {
+  flex: 0 0 44px;
+  min-width: 44px;
+  max-width: 44px;
+}
+
+.spa-sidebar.collapsed .spa-sidebar-body,
+.spa-sidebar.collapsed .spa-tab {
+  display: none;
+}
+
+/* ---------------------------- правая панель ---------------------------- */
+.spa-content {
+  flex: 1 1 auto; /* широкая — под контент */
+  overflow-y: auto;
+  padding: 1.556em 2em 2em;
+  box-sizing: border-box;
+}
+
+/* мобильного бара на desktop нет */
+.spa-mobilebar {
+  display: none;
+}
+
+/* ---------------------------- мобильная раскладка ---------------------------- */
+@media (max-width: 768px) {
+  .spa-layout {
+    display: block;
+  }
+  .spa-content {
+    height: calc(100vh - 44px);
+    height: calc(100dvh - 44px);
+    margin-top: 44px;
+    overflow-y: auto;
+    padding: 1em;
+  }
+  /* панель — скрыта, пока не открыта как полноэкранный оверлей */
+  .spa-sidebar,
+  .spa-sidebar.collapsed {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    flex: 1 1 auto;
+    border-right: 0;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  }
+  .spa-sidebar.open {
+    display: flex;
+  }
+  /* на мобильном сворачивание всей панели не используется */
+  .spa-sidebar.collapsed .spa-sidebar-body,
+  .spa-sidebar.collapsed .spa-tab {
+    display: block;
+  }
+  .spa-toggle {
+    display: none;
+  }
+  .spa-close {
+    display: block;
+  }
+  .spa-mobilebar {
+    display: flex;
+    gap: 6px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 44px;
+    padding: 6px;
+    box-sizing: border-box;
+    z-index: 90;
+    background: #2a2a3a;
+    border-bottom: 1px solid #3a3a4a;
+  }
+  .spa-mobilebar button {
+    flex: 1 1 0;
+    cursor: pointer;
+    font: inherit;
+    color: #d5b66d;
+    background: #1b1d24;
+    border: 1px solid #3a3a4a;
+    border-radius: 4px;
+  }
+  .spa-mobilebar button.active {
+    color: #fff;
+    background: #2f6db0;
+    border-color: #2f6db0;
+  }
+}
+/* ---------------------------- навигационное меню (как в first.container.nav.html) ---------------------------- */
+.avs-navigation-menu {
+  padding: 0.5em 0.5em 0.5em 0;
+}
+
+.avs-navigation-menu__head {
+  padding: 0.2em 1em;
+  font-size: initial;
+  font-weight: bold;
+  color: #d5b66d;
+}
+
+.avs-drop-down-list {
+  padding-inline-start: 1em;
+  list-style-type: none;
+}
+
+.avs-nav-menu-item .avs-drop-down-list {
+  display: none;
+}
+
+.avs-nav-menu-item__content-dot {
+  padding-left: 0.6em;
+}
+
+.avs-nav-menu-item__content-dot:before {
+  content: "• ";
+}
+
+.avs-nav-menu-item__content {
+  display: block;
+  border-radius: 3px;
+}
+
+.avs-nav-menu-item__content:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.avs-nav-menu__hide-checkbox {
+  display: none;
+}
+
+.avs-nav-menu__hide-checkbox:checked ~ .avs-drop-down-list {
+  display: block;
+  background: rgba(136, 136, 136, 0.0705882353);
+  border-radius: 5px;
+}
+
+.avs-nav-menu__hide-checkbox:checked ~ .avs-nav-menu-item__content .avs-nav-menu-item__switcher .avs-nav-menu__down-triangle,
+.avs-nav-menu__right-triangle {
+  display: inline;
+}
+
+.avs-nav-menu__hide-checkbox:checked ~ .avs-nav-menu-item__content .avs-nav-menu-item__switcher .avs-nav-menu__right-triangle,
+.avs-nav-menu__down-triangle {
+  display: none;
+}
+
+#content::-webkit-scrollbar {
+  width: 0.5em;
+}
+
+#content::-webkit-scrollbar-thumb {
+  background-color: rgba(213, 182, 109, 0.1);
+  border-radius: 0.25em;
+}
+
+#content:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(213, 182, 109, 0.65);
+}
+
+.language-qsp .token.comment {
+  color: var(--qsp-scope-comment, #75715e);
+}
+
+.language-html .token.comment {
+  color: var(--qsp-scope-comment, #75715e);
+}
+
+.language-css .token.comment {
+  color: var(--qsp-scope-comment, #75715e);
+}
+
+.language-qsp .token.string {
+  color: var(--qsp-scope-string, #e6db74);
+}
+
+.language-html .token.string {
+  color: var(--qsp-scope-string, #e6db74);
+}
+
+.language-css .token.string {
+  color: var(--qsp-scope-string, #e6db74);
+}
+
+.language-qsp .token.number {
+  color: var(--qsp-scope-number, #ae81ff);
+}
+
+.language-html .token.number {
+  color: var(--qsp-scope-number, #ae81ff);
+}
+
+.language-css .token.number {
+  color: var(--qsp-scope-number, #ae81ff);
+}
+
+.language-qsp .token.operator {
+  color: var(--qsp-scope-operator, #66d9ef);
+}
+
+.language-qsp .token.sign-punctuation {
+  color: var(--qsp-scope-operator, #66d9ef);
+}
+
+.language-qsp .token.keyword {
+  color: var(--qsp-scope-keyword, #67d8ef);
+  font-style: italic;
+}
+
+.language-qsp .token.declarator {
+  color: var(--qsp-scope-keyword, #67d8ef);
+  font-style: italic;
+}
+
+.language-qsp .token.builtin {
+  color: var(--qsp-scope-builtin, #fd9621);
+}
+
+.language-qsp .token.user-call {
+  color: var(--qsp-scope-user-call, #a6e22e);
+  font-style: italic;
+}
+
+.language-qsp .token.sys-variable {
+  color: var(--qsp-scope-sys-variable, #f92672);
+}
+
+.language-qsp .token.user-variable {
+  color: var(--qsp-scope-user-variable, #f8f8f2);
+}
+
+.language-qsp .token.start-location {
+  color: var(--qsp-scope-start-location, #ae81ff);
+}
+
+.language-qsp .token.end-location {
+  color: var(--qsp-scope-end-location, #fd971f);
+}
+
+.language-qsp .token.label {
+  color: var(--qsp-scope-label, #a6e22e);
+  font-weight: bold;
+}
+
+.language-html .token.tag {
+  color: var(--qsp-scope-tag, #f92672);
+}
+
+.language-css .token.atrule {
+  color: var(--qsp-scope-tag, #f92672);
+}
+
+.language-html .token.attr-name {
+  color: var(--qsp-scope-label, #a6e22e);
+  font-weight: bold;
+}
+
+.language-css .token.selector {
+  color: var(--qsp-scope-label, #a6e22e);
+  font-weight: bold;
+}
+
+.language-css .token.property {
+  color: var(--qsp-scope-keyword, #67d8ef);
+  font-style: italic;
+}
+
+.language-css .token.function {
+  color: var(--qsp-scope-command, #bbffaa);
+}
+
+#content pre:has(> code.language-qsp) {
+  color: #f8f8f2;
+  background-color: #272822;
+  margin: 0.4em 0;
+  padding: 0.7em 1em;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+#content pre:has(> code.language-html) {
+  color: #f8f8f2;
+  background-color: #272822;
+  margin: 0.4em 0;
+  padding: 0.7em 1em;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+#content pre:has(> code.language-css) {
+  color: #f8f8f2;
+  background-color: #272822;
+  margin: 0.4em 0;
+  padding: 0.7em 1em;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+#content pre:has(> code.language-qsp) > code {
+  color: #f8f8f2;
+  background-color: transparent;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+}
+
+#content pre:has(> code.language-html) > code {
+  color: #f8f8f2;
+  background-color: transparent;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+}
+
+#content pre:has(> code.language-css) > code {
+  color: #f8f8f2;
+  background-color: transparent;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+}

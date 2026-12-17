@@ -1,0 +1,50 @@
+# qsp_help.toml для сборки easy.math.3: HTML-страницы сайта + SPA.
+# Корень — папка этого файла: easy.math.3/rebuild_manuals/
+# Относительные пути разрешаются от этой папки.
+
+[logging]
+level = "INFO"
+download_log = ".build/logs/build.log"
+
+[markdown_source]
+source_dir = ".."
+content_dir = "docs"
+pages_manifest = "pages.json"
+toc_manifest = "toc.json"
+start_page = "main"
+page_encoding = "utf-8"
+
+# SPA: выход и ресурсы стилей
+[markdown_spa]
+out = "../build_spa"
+res = "../../narod.ru/aleksversus.narod.ru/css/manuals-styles/spa"
+styles = []
+
+# Сайт: выход, шаблон, стили, ссылки
+[markdown_site]
+out = "../../narod.ru/aleksversus.narod.ru/pages/qsp/Easy Libraries/easy.math.3"
+template = "../../narod.ru/aleksversus.narod.ru/template/manuals_templates/easy_lib.html"
+start_page = "main"
+start_page_path = "0-73.manual.html"
+page_path_template = "{slug}/{page_number}.html"
+link_base_url = "http://aleksversus.narod.ru/index/"
+start_page_url = "easy_math_3/0-73"
+page_url_template = "{slug}/{page_number}"
+page_wrapper_class = "avs-page-wrapper"
+content_wrapper_class = "easy-lib-page"
+article_class = "e-block"
+internal_link_class = "avs-page-internal-link"
+external_link_class = "avs-page-external-link"
+paragraph_class = "avs-article-p"
+h1_class = "avs-article-h1"
+h2_class = "avs-article-h2"
+h3_class = "avs-article-h3"
+h4_class = "avs-article-h4"
+h5_class = "avs-article-h5"
+h6_class = "avs-article-h6"
+code_block_class = "Monokai-Code"
+styles = ["_res/css/window.css"]
+
+[[markdown_site.assets]]
+source = "../../narod.ru/aleksversus.narod.ru/css/offline/window.css"
+target = "_res/css/window.css"

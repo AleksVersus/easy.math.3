@@ -1,0 +1,64 @@
+[
+  {
+    "label": "easy.math.qsp",
+    "children": [
+      {
+        "label": "Главная",
+        "slug": "main"
+      },
+      {
+        "label": "Функции",
+        "children": [
+          {
+            "label": "Вспомогательные функции",
+            "slug": "vspomogatelnye_funkcii"
+          },
+          {
+            "label": "Операции над рациональными числами",
+            "slug": "operacii_s_drobnymi_chislami"
+          },
+          {
+            "label": "Логические операции",
+            "slug": "logicheskie_operacii"
+          },
+          {
+            "label": "Операции над текстом",
+            "slug": "operacii_s_tekstom"
+          },
+          {
+            "label": "Операции над шестнадцатеричными числами",
+            "slug": "operacii_s_shestnadcaterichnymi_chislami"
+          },
+          {
+            "label": "Операции над массивами",
+            "slug": "operacii_s_massivami"
+          },
+          {
+            "label": "Операции над массивами. Страница 2",
+            "slug": "operacii_s_massivami_stranica_2"
+          },
+          {
+            "label": "Операции над целыми числами",
+            "slug": "operacii_s_celymi_chislami"
+          },
+          {
+            "label": "Работа с координатной сеткой",
+            "slug": "rabota_s_koordinatnoj_setkoj"
+          },
+          {
+            "label": "Работа с HTML",
+            "slug": "rabota_s_html"
+          },
+          {
+            "label": "Работа с кортежами",
+            "slug": "rabota_s_kortezhami"
+          }
+        ]
+      },
+      {
+        "label": "История версий",
+        "slug": "istorija_versij"
+      }
+    ]
+  }
+]

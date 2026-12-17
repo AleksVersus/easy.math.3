@@ -2,3 +2,5 @@
 node_modules/
 .docusaurus/
 build/
+__pycache__/
+*/.build/
