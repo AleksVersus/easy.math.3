@@ -34,7 +34,7 @@ const config = {
           routeBasePath: '/',
           sidebarPath: './sidebars.js',
         },
-        blog: true,
+        blog: {},
         theme: {
           customCss: './src/css/custom.css',
         },
