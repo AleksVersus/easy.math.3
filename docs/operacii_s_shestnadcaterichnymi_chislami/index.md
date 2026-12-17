@@ -1,5 +1,5 @@
 ---
-sidebar-position: 6
+sidebar_position: 6
 customProps:
   page-number: 0-78
 ---
