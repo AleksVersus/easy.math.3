@@ -9,12 +9,12 @@
 
 from __future__ import annotations
 
+import shutil
 import sys
 from pathlib import Path
 
 TOOLS_DIR = (Path(__file__).resolve().parent.parent.parent.parent.parent.parent.parent
     / "projects" / "github" / "qsp_wiki_to_help")
-print(TOOLS_DIR)
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
@@ -33,6 +33,16 @@ def main() -> None:
     print("== Сборка SPA ==")
     builder.run("markdown-source-to-spa")
 
+    docusaurus_styles = (Path(__file__).resolve().parent.parent.parent.parent.parent.parent.parent
+    / "projects" / "github" / "narod.ru" / "aleksversus.narod.ru" / "css" / "manuals-styles"
+    / "qsp-docusaurus-tokens.css")
+    output_styles = Path(__file__).resolve().parent.parent / "src" / "css" / "qsp-syntax.css"
+
+    if not docusaurus_styles.is_file():
+        raise FileNotFoundError(f"не найден исходный стиль: {docusaurus_styles}")
+
+    output_styles.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(docusaurus_styles, output_styles)
 
 if __name__ == "__main__":
     main()

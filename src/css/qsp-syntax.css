@@ -1,89 +1,100 @@
-[data-theme='light'] {
-    /* --qsp-scope-user-variable: #e0e0e0; */
-    --qsp-scope-sys-variable: rgb(167,29,93);
-    --qsp-scope-builtin: rgb(98,163,92);
-    /* --qsp-scope-operator: rgb(127,233,231); */
-    --qsp-scope-label: rgb(34, 85, 22);
-    --qsp-scope-start-location: rgb(121,93,163);
-    --qsp-scope-end-location: rgb(121,93,163);
+.language-qsp .token.comment {
+  color: var(--qsp-scope-comment, #75715e);
 }
 
-[data-theme='dark'] {
-    --qsp-scope-user-variable: #e0e0e0;
-    --qsp-scope-sys-variable: rgb(255,184,107);
-    --qsp-scope-builtin: rgb(36,147,164);
-    --qsp-scope-number: rgb(80,250,123);
-    --qsp-scope-operator: rgb(127,233,231);
-    --qsp-scope-label: rgb(241,250,140);
-    --qsp-scope-start-location: rgb(255,121,198);
-    --qsp-scope-end-location: rgb(139,233,253);
+.language-qsp .token.string {
+  color: var(--qsp-scope-string, #e6db74);
 }
 
-/* Custom highlighting of qsp-code */
-.language-qsp .token.sys-variable {
-    color: var(--qsp-scope-sys-variable);
-}
-
-.language-qsp .token.user-variable {
-    color: var(--qsp-scope-user-variable);
-}
-
-.language-qsp .token.builtin {
-    color: var(--qsp-scope-builtin);
+.language-qsp .token.interpolation .token.string {
+  color: var(--qsp-scope-string, #e6db74);
 }
 
 .language-qsp .token.number {
-    color: var(--qsp-scope-number);
+  color: var(--qsp-scope-number, #ae81ff);
 }
 
-.language-qsp .token.sign-punctuation,
+.language-qsp .token.interpolation .token.number {
+  color: var(--qsp-scope-number, #ae81ff);
+}
+
 .language-qsp .token.operator {
-    color: var(--qsp-scope-operator);
+  color: var(--qsp-scope-operator, #66d9ef);
 }
 
-.language-qsp .token.start-location {
-    color: var(--qsp-scope-start-location);
-    font-weight: bold;
-}
-.language-qsp .token.end-location {
-    color: var(--qsp-scope-end-location);
-    font-weight: bold;
+.language-qsp .token.sign-punctuation {
+  color: var(--qsp-scope-operator, #66d9ef);
 }
 
-.language-qsp .token.label {
-    color: var(--qsp-scope-label);
-    font-weight: bolder;
+.language-qsp .token.interpolation .token.operator {
+  color: var(--qsp-scope-operator, #66d9ef);
+}
+
+.language-qsp .token.interpolation .token.sign-punctuation {
+  color: var(--qsp-scope-operator, #66d9ef);
+}
+
+.language-qsp .token.keyword {
+  color: var(--qsp-scope-keyword, #67d8ef);
+  font-style: italic;
 }
 
 .language-qsp .token.declarator {
-    color: var(--qsp-scope-operator);
-    font-style: italic;
+  color: var(--qsp-scope-keyword, #67d8ef);
+  font-style: italic;
 }
 
-.language-qsp .token.interpolation.user-variable {
-    color: var(--qsp-scope-user-variable, #3a3a3a) !important;
+.language-qsp .token.builtin {
+  color: var(--qsp-scope-builtin, #fd9621);
 }
 
-.language-qsp .token.interpolation.sys-variable {
-    color: var(--qsp-scope-sys-variable) !important;
+.language-qsp .token.interpolation .token.builtin {
+  color: var(--qsp-scope-builtin, #fd9621);
 }
 
-.language-qsp .token.interpolation.builtin,
-.language-qsp .token.interpolation.user-call {
-    color: var(--qsp-scope-builtin) !important;
+.language-qsp .token.user-call {
+  color: var(--qsp-scope-user-call, #a6e22e);
+  font-style: italic;
 }
 
-.language-qsp .token.interpolation.number {
-    color: var(--qsp-scope-number, rgb(121, 76, 205)) !important;
+.language-qsp .token.interpolation .token.user-call {
+  color: var(--qsp-scope-user-call, #a6e22e);
+  font-style: italic;
 }
 
-.language-qsp .token.interpolation.operator,
-.language-qsp .token.interpolation.sign-punctuation,
-.language-qsp .token.interpolation.interpolation-punctuation {
-    color: var(--qsp-scope-operator, rgb(85, 169, 167)) !important;
+.language-qsp .token.sys-variable {
+  color: var(--qsp-scope-sys-variable, #f92672);
 }
 
-.language-qsp .token.interpolation.declarator {
-    color: var(--qsp-scope-operator, rgb(85, 169, 167)) !important;
-    font-style: italic;
+.language-qsp .token.interpolation .token.sys-variable {
+  color: var(--qsp-scope-sys-variable, #f92672);
+}
+
+.language-qsp .token.user-variable {
+  color: var(--qsp-scope-user-variable, #f8f8f2);
+}
+
+.language-qsp .token.interpolation .token.user-variable {
+  color: var(--qsp-scope-user-variable, #f8f8f2);
+}
+
+.language-qsp .token.start-location {
+  color: var(--qsp-scope-start-location, #ae81ff);
+}
+
+.language-qsp .token.interpolation .token.start-location {
+  color: var(--qsp-scope-start-location, #ae81ff);
+}
+
+.language-qsp .token.end-location {
+  color: var(--qsp-scope-end-location, #fd971f);
+}
+
+.language-qsp .token.interpolation .token.end-location {
+  color: var(--qsp-scope-end-location, #fd971f);
+}
+
+.language-qsp .token.label {
+  color: var(--qsp-scope-label, #a6e22e);
+  font-weight: bold;
 }
