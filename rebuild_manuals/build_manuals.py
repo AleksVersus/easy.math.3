@@ -34,8 +34,8 @@ def main() -> None:
     builder.run("markdown-source-to-spa")
 
     docusaurus_styles = (Path(__file__).resolve().parent.parent.parent.parent.parent.parent.parent
-    / "projects" / "github" / "narod.ru" / "aleksversus.narod.ru" / "css" / "manuals-styles"
-    / "qsp-docusaurus-tokens.css")
+    / "projects" / "github" / "narod.ru" / "aleksversus.narod.ru" / "css" / "manuals-styles" / "docusaurus"
+    / "qsp-syntax.css")
     output_styles = Path(__file__).resolve().parent.parent / "src" / "css" / "qsp-syntax.css"
 
     if not docusaurus_styles.is_file():
